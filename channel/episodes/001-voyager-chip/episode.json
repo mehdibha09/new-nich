@@ -1,0 +1,44 @@
+{
+  "id": "001-voyager-chip",
+  "series": "PATCHED",
+  "topic": "Voyager 1 FDS memory repair (2023-2024)",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "cover": { "image": "PIA17462.jpg", "kicker": "VOYAGER 1", "lines": ["FIXED FROM", "15 BILLION", "MILES AWAY"], "tag": "NO TEST RUN" },
+  "_format": "Each scene is one narrator beat. chunks = [caption shown, words spoken]. Wrap a caption word in *stars* to highlight it. 'pause' is silence after the beat, in seconds.",
+  "scenes": [
+    { "visual": "hook", "pause": 0.25, "chunks": [
+      ["They fixed a", "They fixed a"], ["*dying computer*", "dying computer"], ["*15 billion*", "fifteen billion"], ["miles away.", "miles away,"],
+      ["And they couldn't", "and they couldn't"], ["*test the fix.*", "test the fix first."] ] },
+    { "visual": "launch", "pause": 0.2, "chunks": [
+      ["Voyager 1", "Voyager One"], ["launched in *1977*.", "launched in nineteen seventy seven."],
+      ["In November 2023,", "In November, twenty twenty three,"] ] },
+    { "visual": "gibberish", "pause": 0.25, "chunks": [
+      ["it started sending", "it started sending"], ["home *gibberish*.", "home gibberish."],
+      ["It could still", "It could still"], ["hear Earth.", "hear Earth."], ["But it had", "But it had"], ["stopped *making sense*.", "stopped making sense."] ] },
+    { "visual": "poke", "pause": 0.2, "chunks": [
+      ["In March,", "In March,"], ["engineers sent", "engineers sent"], ["it a *poke*,", "it a poke,"],
+      ["and got back", "and got back"], ["a copy of its", "a copy of its"], ["own *memory*.", "own memory."] ] },
+    { "visual": "deadchip", "pause": 0.3, "chunks": [
+      ["One *chip*", "One chip"], ["had failed.", "had failed."], ["*3%* of that", "Three percent of that"], ["computer's memory,", "computer's memory,"],
+      ["with part of", "with part of"], ["its *program*", "its program"], ["stuck inside.", "stuck inside."] ] },
+    { "visual": "nospare", "pause": 0.25, "chunks": [
+      ["Nobody can", "Nobody can"], ["swap a chip", "swap a chip"], ["out there.", "out there."],
+      ["And the *spare*", "And the spare memory"], ["died in *1981*.", "died back in nineteen eighty one."] ] },
+    { "visual": "relocate", "pause": 0.25, "chunks": [
+      ["So they *cut*", "So they cut"], ["the code", "the code"], ["into pieces,", "into pieces,"], ["hid them in", "hid them in"], ["*free space*,", "free space,"],
+      ["and rewired the", "and rewired the"], ["references", "references"], ["*by hand*.", "by hand."] ] },
+    { "visual": "nosim", "pause": 0.35, "chunks": [
+      ["No *simulator*.", "No simulator."], ["No *test rig*.", "No test rig."], ["They checked it", "They checked it"], ["by *reading it*.", "by reading it."] ] },
+    { "visual": "signal", "pause": 0.45, "chunks": [
+      ["On April 18th,", "On April eighteenth,"], ["they hit *send*.", "they hit send."], ["*22½ hours*", "Twenty two and a half hours"], ["to get there.", "to get there."],
+      ["*22½ hours*", "Twenty two and a half hours"], ["to hear back.", "to hear back."] ] },
+    { "visual": "answer", "pause": 0.3, "chunks": [
+      ["On April 20th,", "On April twentieth,"], ["Voyager *answered*.", "Voyager answered,"], ["In data they", "in data they"], ["could *read*.", "could read."] ] },
+    { "visual": "instruments", "pause": 0.25, "chunks": [
+      ["By June, all", "By June, all"], ["*4 science*", "four science"], ["*instruments*", "instruments"], ["were working.", "were working again."] ] },
+    { "visual": "lightday", "pause": 0.9, "chunks": [
+      ["And in November 2026,", "And in November, twenty twenty six,"], ["it got a full", "it got a full"], ["*light-day*", "light day"], ["from home.", "from home."],
+      ["So the next fix", "So the next fix"], ["is even *harder*.", "is even harder."] ] }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "id": "NNN-slug", "series": "PATCHED", "topic": "", "voice": "am_michael", "speed": 1.08,
+  "cover": { "image": "FILE.jpg", "kicker": "", "lines": ["", "", ""], "tag": "" },
+  "scenes": [ { "visual": "function_name_in_visuals_py", "pause": 0.25, "chunks": [["Caption *words*", "spoken words"]] } ]
+}
