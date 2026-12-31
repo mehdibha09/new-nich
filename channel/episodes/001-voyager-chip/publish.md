@@ -19,11 +19,11 @@ Images: NASA/JPL-Caltech. Not affiliated with or endorsed by NASA. Narration use
 
 #Voyager1 #Space #Engineering #Software #Shorts
 
-## TikTok caption
-The spare memory died in 1981. The fix couldn't be tested. They sent it anyway. #voyager1 #space #engineering #coding
-
 ## Instagram caption
-How do you repair a computer nobody can touch? Voyager 1, 2024. Images: NASA/JPL-Caltech. #voyager1 #space #engineering #spacefacts
+How do you repair a computer nobody can touch? Voyager 1, 2024. Images: NASA/JPL-Caltech. Synthetic voice. #voyager1 #space #engineering #spacefacts
+
+## Facebook caption
+The spare memory died in 1981. The fix couldn't be tested first. They sent it anyway. Images: NASA/JPL-Caltech. Synthetic voice. #Voyager1 #Space #Engineering
 
 ## Pinned comment
 Would you have pressed send on a patch you couldn't test?

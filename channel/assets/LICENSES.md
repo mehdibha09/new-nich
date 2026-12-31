@@ -29,3 +29,17 @@ faster-whisper and Whisper models (MIT) · Pillow (MIT-CMU) · NumPy (BSD) · im
 
 ## Quoted text
 One short sentence from JPL's Jeff Mellstrom, attributed on screen via EE Journal.
+
+## Images (episode 002), from images.nasa.gov, resized
+Same NASA terms as above. No identifiable people seen.
+
+| File (NASA ID) | Use | Credit |
+|---|---|---|
+| PIA21839 | Hook and cover (artist concept) | NASA/JPL-Caltech |
+| PIA13277 | Goldstone antenna | NASA/JPL-Caltech |
+| PIA21729 | Voyager system test, 1976 | NASA/JPL-Caltech |
+| PIA25137 | Deep Space Station 53, Madrid | NASA/JPL-Caltech |
+| PIA04495 | Artist concept | NASA/JPL |
+
+## Channel artwork
+`launch/` art is drawn by `pipeline/brand.py` with the fonts above. No third-party images.

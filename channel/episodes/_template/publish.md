@@ -3,6 +3,6 @@
 **Slot:**
 ## Title
 ## Description (YouTube) — include sources, image credits, synthetic-voice note
-## TikTok caption
 ## Instagram caption
+## Facebook caption
 ## Pinned comment

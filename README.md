@@ -2,8 +2,8 @@
 
 Short-video channel: true stories of machines repaired when nobody could reach them.
 
-- **Start here:** [`channel/README.md`](channel/README.md)
-- **First Short:** [`channel/episodes/001-voyager-chip/final.mp4`](channel/episodes/001-voyager-chip/final.mp4) · [publish package](channel/episodes/001-voyager-chip/publish.md)
-- **Strategy:** [`channel/docs/01-strategy.md`](channel/docs/01-strategy.md)
+- **Start here:** [`channel/launch/README.md`](channel/launch/README.md) (create the channel on YouTube, Instagram and Facebook)
+- **Ready videos:** [episode 001](channel/episodes/001-voyager-chip/final.mp4) · [episode 002](channel/episodes/002-voyager-silent/final.mp4)
+- **Working on the channel:** [`channel/README.md`](channel/README.md)
 
-`src/` is an optional read-only studio page (Next.js): `npm install`, set `DATABASE_URL` (used only by the health check), `npm run build && npm start`.
+`src/` is an optional launch dashboard (Next.js): `npm install`, set `DATABASE_URL`, `npx drizzle-kit push` (checklist table), `npm run build && npm start`.

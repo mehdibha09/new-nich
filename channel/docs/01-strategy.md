@@ -9,7 +9,7 @@ Figures marked **(3rd party)** come from vendors or blogs, not the platform. Re-
 | Niche | Science & engineering storytelling (space first) |
 | Audience | English-speaking, US first, 18-44, curious about tech, space and software |
 | Language | English |
-| Platforms | YouTube Shorts (primary); same file on TikTok and Instagram Reels |
+| Platforms | YouTube Shorts (primary); same file on Instagram Reels and Facebook Reels |
 | Length | 61-75 s |
 | Format | One real repair per video: impossible problem → clue → clever fix → payoff |
 | Visuals | Public-domain-style NASA archive photos + original code-drawn diagrams |
@@ -27,12 +27,12 @@ Figures marked **(3rd party)** come from vendors or blogs, not the platform. Re-
 
 **Audience and language.** English reaches the higher-paying ad markets. Narration is synthetic, so no accent or filming skill is needed.
 
-**Platforms.**
-- YouTube is the only one of the three with a realistic route to ad income for most countries. Check yours on the [availability list](https://support.google.com/youtube/answer/7101720?hl=en).
-- TikTok Creator Rewards needs 10,000 followers, 100,000 views in 30 days, videos over 1 minute, and residence in one of 8 countries (US, UK, DE, FR, JP, KR, BR, MX). [Abondy](https://abondy.app/guides/tiktok-creator-rewards-countries) **(3rd party)**
-- Reels over 3 minutes are not recommended to new audiences. [MakeAIVideo](https://makeaivideo.ai/blog/ai-video-specs) **(3rd party)**
+**Platforms** (owner's choice, 31 Dec 2026: YouTube, Instagram, Facebook only).
+- YouTube is the primary route to ad income. Check your country on the [availability list](https://support.google.com/youtube/answer/7101720?hl=en).
+- Facebook Content Monetization is invite-only. [Summary](https://www.whattoupload.com/blog/facebook-reels-monetization) **(3rd party)**
+- Instagram is for reach and brand deals. Reels over 3 minutes are not recommended to new audiences. [PostReadyGo](https://www.postreadygo.com/blog/facebook-reels-vs-instagram-reels) **(3rd party)**
 
-**Length 61-75 s.** A 2023 study of 5,400 Shorts found those holding viewers over 50 s averaged the most views; that requires a video longer than 50 s that people finish. [TubeBuddy summary](https://www.tubebuddy.com/blog/youtube-shorts-length) **(3rd party)**. Over 60 s also keeps TikTok Rewards eligibility open. YouTube publishes no ideal length. Caveat: a weak story at 65 s does worse than a strong one at 35 s.
+**Length 61-75 s.** A 2023 study of 5,400 Shorts found those holding viewers over 50 s averaged the most views; that requires a video longer than 50 s that people finish. [TubeBuddy summary](https://www.tubebuddy.com/blog/youtube-shorts-length) **(3rd party)**. YouTube publishes no ideal length. Caveat: a weak story at 65 s does worse than a strong one at 35 s.
 
 **Visual style.** Real imagery builds trust and needs no realistic-AI disclosure; custom diagrams are what make the channel not look templated. NASA material is usable with credit, without logos and without implying endorsement. [NASA guidelines](https://www.nasa.gov/nasa-brand-center/)
 

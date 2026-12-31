@@ -15,6 +15,7 @@ Never commit tokens, passwords or `.env` (this repository is public).
 ## Layout
     docs/      strategy, rules, production, publishing
     state/     progress, decisions, lessons, backlog, metrics
+    launch/    channel artwork, setup text, calendar
     assets/    fonts and licences
-    pipeline/  make.py, audio.py, visuals.py, qa.py, setup.sh
+    pipeline/  make.py, brand.py, audio.py, visuals.py, qa.py, setup.sh
     episodes/  one folder per video (_template to copy)

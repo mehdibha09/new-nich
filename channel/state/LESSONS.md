@@ -10,3 +10,5 @@
 - A live-looking distance counter turned a 2024 figure into a false 2026 one. Date every changing number.
 - Check verbs literally: "couldn't talk back" was wrong (it transmitted, unreadably).
 - Single-source facts are marked in research.md.
+- Check the latest mission news before scripting or posting: Voyager 1 had a month-long dropout right after episode 001's final event.
+- Scripts under ~165 words render below 61 s at speed 1.08. Add sourced facts, not filler.

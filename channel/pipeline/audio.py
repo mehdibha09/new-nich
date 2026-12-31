@@ -106,7 +106,7 @@ def _add(mix, sig, at, gain=1.0):
 def music(total, scenes):
     """Dark A-minor pad and pulse that turns to C major when Voyager answers."""
     mix = np.zeros(int(total * SR) + SR, np.float32)
-    resolve = next((s["start"] for s in scenes if s["visual"] == "answer"), total * 0.8)
+    resolve = next((s["start"] for s in scenes if s["visual"] in ("answer", "back")), total * 0.8)
     minor = [[110, 130.81, 164.81], [87.31, 130.81, 174.61], [73.42, 110, 146.83], [82.41, 123.47, 164.81]]
     major = [[130.81, 164.81, 196], [98, 146.83, 196], [87.31, 130.81, 174.61], [130.81, 196, 261.63]]
     bar, t, i = 4.0, 0.0, 0
@@ -118,7 +118,7 @@ def music(total, scenes):
         i += 1
         t += bar
     # heartbeat-style pulse, denser after the dead chip is revealed
-    dense = next((s["start"] for s in scenes if s["visual"] == "relocate"), total / 2)
+    dense = next((s["start"] for s in scenes if s["visual"] in ("relocate", "records")), total / 2)
     t, k = 0.0, 0
     while t < total:
         step = .25 if dense <= t else .5
@@ -180,6 +180,17 @@ def sfx(total, scenes):
         if v == "instruments":
             for k in range(4):
                 blip(a + .35 + k * .4, 880 + 110 * k, .22, .14)
+        if v == "silent_hook":
+            boom(0.02, .9)
+            boom(a + c[4], .6)
+        if v == "carrier":
+            boom(a + c[1], .8)
+        if v == "vectors":
+            boom(a + c[-1], .5)
+        if v == "back":
+            boom(a, .5)
+            for k, f in enumerate([523.25, 659.25, 783.99, 1046.5]):
+                blip(a + c[2] + k * .09, f, .28, .6)
         if v == "lightday":
             boom(a + c[2], .7)
     return mix[: int(total * SR)]

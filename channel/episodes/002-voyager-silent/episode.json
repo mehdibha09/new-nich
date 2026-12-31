@@ -1,0 +1,37 @@
+{
+  "id": "002-voyager-silent",
+  "series": "PATCHED",
+  "topic": "Voyager 1 data dropout and recovery (Nov-Dec 2026)",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "cover": { "image": "PIA21839.jpg", "kicker": "VOYAGER 1", "lines": ["THE CLUE", "45 YEARS", "OLD"], "tag": "IT WENT SILENT" },
+  "scenes": [
+    { "visual": "silent_hook", "pause": 0.25, "chunks": [
+      ["Voyager 1", "Voyager One"], ["went *silent*,", "went silent,"], ["*16 billion*", "sixteen billion"], ["miles away.", "miles away."],
+      ["A clue was", "A clue was"], ["in records", "sitting in records"], ["from *1981*.", "from nineteen eighty one."] ] },
+    { "visual": "carrier", "pause": 0.25, "chunks": [
+      ["On November 14th,", "On November fourteenth,"], ["its data *stopped*.", "its data stopped."], ["But its *radio*", "But its radio"], ["signal kept coming.", "signal kept coming."],
+      ["Like a phone line", "Like a phone line"], ["with *no words*.", "with no words on it."] ] },
+    { "visual": "twodays", "pause": 0.25, "chunks": [
+      ["Four days later,", "Four days later,"], ["it passed one", "it passed one"], ["*light-day*", "light day"], ["from Earth.", "from Earth."],
+      ["Now every *command*", "Now every command"], ["takes a full day", "takes a full day"], ["to get there.", "to get there."], ["The reply takes", "The reply takes"], ["*another day*.", "another day."],
+      ["One question,", "One question,"], ["*two days*.", "two days."] ] },
+    { "visual": "twice", "pause": 0.25, "chunks": [
+      ["This had happened", "This had happened"], ["*twice before*.", "twice before."], ["In 1981,", "In nineteen eighty one,"], ["and in 2023.", "and in twenty twenty three."],
+      ["Each time, a", "Each time, for a"], ["*different cause*.", "different reason."] ] },
+    { "visual": "records", "pause": 0.2, "chunks": [
+      ["So the team", "So the team"], ["went back to", "went back to"], ["*both* sets", "both sets"], ["of old records.", "of old records."] ] },
+    { "visual": "vectors", "pause": 0.3, "chunks": [
+      ["The 1981 notes", "The nineteen eighty one notes"], ["described bad", "described bad"], ["*state vectors*:", "state vectors."], ["a list of", "A list of"], ["computer *settings*.", "computer settings."],
+      ["Get them wrong,", "Get them wrong,"], ["and the data", "and the data"], ["*stops*.", "stops."] ] },
+    { "visual": "reset", "pause": 0.3, "chunks": [
+      ["So they *reset*", "So they reset"], ["the data computer", "the data computer"], ["and set that list", "and set that list"], ["*right* again.", "right again."] ] },
+    { "visual": "back", "pause": 0.3, "chunks": [
+      ["On December 8th,", "On December eighth,"], ["health reports", "health reports"], ["*came back*.", "came back."] ] },
+    { "visual": "science", "pause": 0.25, "chunks": [
+      ["The team made", "The team made"], ["sure it was safe.", "sure it was safe."], ["On December 19th,", "Then, on December nineteenth,"], ["the *science*", "the science"], ["returned too.", "returned too."],
+      ["It sent copies", "It also sent home copies"], ["of its *memory*,", "of its memory,"], ["so engineers can", "so engineers can"], ["check its health.", "check its health."] ] },
+    { "visual": "unsolved", "pause": 0.9, "chunks": [
+      ["But what *scrambled*", "But what scrambled"], ["those settings?", "those settings?"], ["At last report,", "At last report,"], ["NASA was still", "NASA was still"], ["*looking*.", "looking."] ] }
+  ]
+}

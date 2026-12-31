@@ -16,6 +16,9 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).parent))
 import visuals as V  # noqa: E402
+import scenes_ep002  # noqa: E402
+
+V.SCENES.update(scenes_ep002.SCENES)
 
 FPS = 30
 
