@@ -190,7 +190,7 @@ def sfx(total, scenes):
         if v == "back":
             boom(a, .5)
             for k, f in enumerate([523.25, 659.25, 783.99, 1046.5]):
-                blip(a + c[2] + k * .09, f, .28, .6)
+                blip(a + c[min(2, len(c) - 1)] + k * .09, f, .28, .6)
         if v == "lightday":
             boom(a + c[2], .7)
     return mix[: int(total * SR)]
@@ -202,7 +202,8 @@ def mix_master(voice, scenes, out_wav):
     m, fx = (np.pad(x, (0, max(0, len(voice) - len(x))))[: len(voice)] for x in (music(total, scenes), sfx(total, scenes)))
     # duck the music under speech
     win = int(.25 * SR)
-    energy = np.convolve(np.abs(voice), np.ones(win) / win, "same") if len(voice) < 5e6 else np.abs(voice)
+    c = np.concatenate([[0.0], np.cumsum(np.pad(np.abs(voice), (win // 2, win - win // 2)), dtype=np.float64)])
+    energy = ((c[win:] - c[:-win]) / win)[: len(voice)]
     duck = 1 - .55 * np.clip(energy / .05, 0, 1)
     fade = _env(len(voice), .05, 1.2)
     out = voice + (m * duck * .17 + fx * .13) * fade

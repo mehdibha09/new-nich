@@ -1,5 +1,7 @@
 # Strategy (decided 31 Dec 2026)
 
+**Update 1 Jan 2027:** length, schedule and the 12-upload rule below are superseded by `../state/DECISIONS.md` and `../state/PROGRESS.md`.
+
 Figures marked **(3rd party)** come from vendors or blogs, not the platform. Re-check anything money-related before relying on it.
 
 ## Summary

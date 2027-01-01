@@ -7,7 +7,7 @@ True stories of machines repaired when nobody could reach them.
 2. `state/LESSONS.md`: mistakes not to repeat
 3. `docs/01-strategy.md`, `docs/02-playbook.md`
 4. `docs/03-production.md`: how to build a video
-5. `state/BACKLOG.md`: next topics
+5. `state/METRICS.csv`: results so far
 
 Before finishing a session: update PROGRESS, DECISIONS, LESSONS and `assets/LICENSES.md`, then commit and push.
 Never commit tokens, passwords or `.env` (this repository is public).
@@ -15,7 +15,7 @@ Never commit tokens, passwords or `.env` (this repository is public).
 ## Layout
     docs/      strategy, rules, production, publishing
     state/     progress, decisions, lessons, backlog, metrics
-    launch/    channel artwork, setup text, calendar
+    launch/    channel artwork, setup text
     assets/    fonts and licences
     pipeline/  make.py, brand.py, audio.py, visuals.py, qa.py, setup.sh
     episodes/  one folder per video (_template to copy)

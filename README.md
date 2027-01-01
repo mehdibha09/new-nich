@@ -1,9 +1,13 @@
 # PATCHED
 
-Short-video channel: true stories of machines repaired when nobody could reach them.
+True stories of machines repaired when nobody could reach them.
 
-- **Start here:** [`channel/launch/README.md`](channel/launch/README.md) (create the channel on YouTube, Instagram and Facebook)
-- **Ready videos:** [episode 001](channel/episodes/001-voyager-chip/final.mp4) · [episode 002](channel/episodes/002-voyager-silent/final.mp4)
-- **Working on the channel:** [`channel/README.md`](channel/README.md)
+**Ready to upload**
+- Short: [Apollo 13](channel/episodes/003-apollo-13/final.mp4) · [text](channel/episodes/003-apollo-13/publish.md)
+- Long, 5:25: [Voyager 1](channel/episodes/L01-voyager-full/final.mp4) · [text](channel/episodes/L01-voyager-full/publish.md)
 
-`src/` is an optional launch dashboard (Next.js): `npm install`, set `DATABASE_URL`, `npx drizzle-kit push` (checklist table), `npm run build && npm start`.
+**Rule:** make no further video until these results are read. See [progress](channel/state/PROGRESS.md).
+
+Build a video: `bash channel/pipeline/setup.sh`, then `python3 channel/pipeline/story.py channel/episodes/<id>`.
+
+`src/` is the studio page (videos and results log): `npm install`, set `DATABASE_URL`, `npx drizzle-kit push`, `npm run build && npm start`.

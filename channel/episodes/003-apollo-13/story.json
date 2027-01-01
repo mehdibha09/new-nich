@@ -1,0 +1,25 @@
+{
+ "id": "003-apollo-13",
+ "format": "short",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "cover": {"img": "as13-62-8929.jpg", "f": [0.22, 0.5], "lines": ["SQUARE FILTER", "ROUND HOLE"]},
+ "scenes": [
+  {"text": "Their own *breath* was about to poison them.", "pause": 0.15, "sfx": "hook",
+   "v": {"img": "as13-62-8929.jpg", "f": [0.22, 0.5], "z": [1.12, 1.28], "big": ["THIS BOX KEPT", "3 MEN ALIVE"], "y": 1090, "label": "APOLLO 13 · REAL PHOTO", "credit": "Apollo 13, inside the lunar module: NASA"}},
+  {"text": "The spare air filters were *square*. The holes were *round*.", "pause": 0.2, "sfx": "deadchip",
+   "v": {"diagram": "fit"}},
+  {"text": "And home was over {200,000|two hundred thousand} miles away.", "pause": 0.2,
+   "v": {"img": "as13-59-8500.jpg", "z": [1.15, 1.35], "f": [0.5, 0.1], "big": ["200,000+", "MILES AWAY"], "y": 1060, "label": "AN OXYGEN TANK HAD BLOWN", "red": true, "credit": "Apollo 13 in flight: NASA"}},
+  {"text": "So engineers on the ground made square fit round, using only what was on board.", "pause": 0.2,
+   "v": {"img": "S70-35013.jpg", "f": [0.5, 0.5], "z": [1.0, 1.16], "label": "HOUSTON · 15 APRIL 1970", "credit": "Prototype in Mission Control: NASA"}},
+  {"text": "A plastic bag. Cardboard. A spacesuit hose. And *tape.*", "pause": 0.2, "sfx": "records",
+   "v": {"diagram": "list", "items": ["PLASTIC BAG", "CARDBOARD", "SPACESUIT HOSE", "DUCT TAPE"]}},
+  {"text": "They tested it on Earth. Then they talked the crew through it, step by step.", "pause": 0.2,
+   "v": {"img": "as13-62-8929.jpg", "f": [0.3, 0.3], "z": [1.0, 1.2], "label": "BUILT IN SPACE", "credit": "The crew's adapter: NASA"}},
+  {"text": "The poison level *dropped*.", "pause": 0.35, "sfx": "back",
+   "v": {"diagram": "co2", "mode": "fall"}},
+  {"text": "All three came home, thanks to a box made of *spare parts.*", "pause": 0.6,
+   "v": {"img": "S70-35638.jpg", "z": [1.0, 1.15], "f": [0.5, 0.5], "label": "SPLASHDOWN · 17 APRIL", "credit": "Apollo 13 splashdown: NASA"}}
+ ]
+}

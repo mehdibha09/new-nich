@@ -12,3 +12,7 @@
 - Single-source facts are marked in research.md.
 - Check the latest mission news before scripting or posting: Voyager 1 had a month-long dropout right after episode 001's final event.
 - Scripts under ~165 words render below 61 s at speed 1.08. Add sourced facts, not filler.
+- Short 001: a dim still held for 6 s, with no subject name on screen, got 23.9% stayed. Open on a real object, the problem, and 4-6 big words.
+- Don't open on the resolution ("they fixed").
+- Whisper needs `av` below 17.
+- Long renders exceed 10 minutes with QA: run in the background.

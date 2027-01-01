@@ -1,0 +1,731 @@
+1
+00:00:00,000 --> 00:00:01,380
+In 2023,
+
+2
+00:00:01,380 --> 00:00:04,841
+a computer failed 15 billion miles from Earth.
+
+3
+00:00:04,901 --> 00:00:06,321
+You cannot touch it.
+
+4
+00:00:06,321 --> 00:00:08,441
+You cannot swap a single part.
+
+5
+00:00:08,441 --> 00:00:10,361
+And every question you ask takes 45
+
+6
+00:00:10,361 --> 00:00:12,130
+hours to answer.
+
+7
+00:00:12,190 --> 00:00:14,050
+The development tools are gone.
+
+8
+00:00:14,050 --> 00:00:15,930
+So is the test equipment.
+
+9
+00:00:15,930 --> 00:00:17,470
+And if your fix is wrong,
+
+10
+00:00:17,470 --> 00:00:19,097
+you may never hear from it again.
+
+11
+00:00:19,157 --> 00:00:22,457
+This is how engineers repaired Voyager 1 anyway.
+
+12
+00:00:22,457 --> 00:00:22,877
+And why,
+
+13
+00:00:22,877 --> 00:00:24,657
+almost three years later,
+
+14
+00:00:24,657 --> 00:00:26,561
+it went silent again.
+
+15
+00:00:26,701 --> 00:00:28,461
+Voyager 1 launched on September 5th,
+
+16
+00:00:28,461 --> 00:00:30,836
+1977.
+
+17
+00:00:30,896 --> 00:00:32,696
+It was built to study Jupiter and Saturn,
+
+18
+00:00:32,696 --> 00:00:35,116
+on a mission designed to last about
+
+19
+00:00:35,116 --> 00:00:36,447
+five years.
+
+20
+00:00:36,507 --> 00:00:38,367
+It reached Jupiter in 1979,
+
+21
+00:00:38,367 --> 00:00:40,827
+and sent back storms bigger than our
+
+22
+00:00:40,827 --> 00:00:41,826
+whole planet.
+
+23
+00:00:41,886 --> 00:00:43,006
+In 1980,
+
+24
+00:00:43,006 --> 00:00:45,026
+it swept past Saturn.
+
+25
+00:00:45,026 --> 00:00:46,886
+That flyby bent its path up and
+
+26
+00:00:46,886 --> 00:00:48,655
+out of the plane of the planets.
+
+27
+00:00:48,715 --> 00:00:49,615
+Ten years later,
+
+28
+00:00:49,615 --> 00:00:51,195
+it turned around and took one last
+
+29
+00:00:51,195 --> 00:00:52,855
+family portrait.
+
+30
+00:00:52,855 --> 00:00:53,255
+In it,
+
+31
+00:00:53,255 --> 00:00:55,527
+Earth is a single pale dot.
+
+32
+00:00:55,587 --> 00:00:56,487
+In 2012,
+
+33
+00:00:56,487 --> 00:00:58,687
+it crossed into interstellar space,
+
+34
+00:00:58,687 --> 00:01:00,647
+the region between the stars.
+
+35
+00:01:00,647 --> 00:01:02,247
+And it kept talking.
+
+36
+00:01:02,367 --> 00:01:04,167
+To understand what broke,
+
+37
+00:01:04,167 --> 00:01:05,847
+you need to know that Voyager carries
+
+38
+00:01:05,847 --> 00:01:07,067
+three computers,
+
+39
+00:01:07,067 --> 00:01:08,339
+each with a backup.
+
+40
+00:01:08,399 --> 00:01:10,219
+One handles commands.
+
+41
+00:01:10,219 --> 00:01:11,739
+One keeps the spacecraft pointed,
+
+42
+00:01:11,739 --> 00:01:14,007
+so its antenna can find Earth.
+
+43
+00:01:14,067 --> 00:01:14,607
+And one,
+
+44
+00:01:14,607 --> 00:01:15,767
+the flight data system,
+
+45
+00:01:15,767 --> 00:01:17,427
+collects the measurements,
+
+46
+00:01:17,427 --> 00:01:18,427
+packs them up,
+
+47
+00:01:18,427 --> 00:01:20,157
+and hands them to the radio.
+
+48
+00:01:20,217 --> 00:01:23,097
+Its memory holds about eight thousand words.
+
+49
+00:01:23,097 --> 00:01:25,576
+Your phone holds billions of bytes.
+
+50
+00:01:25,656 --> 00:01:27,516
+And its backup memory had already failed,
+
+51
+00:01:27,516 --> 00:01:29,836
+back in 1981.
+
+52
+00:01:29,836 --> 00:01:31,751
+There was no spare left.
+
+53
+00:01:31,891 --> 00:01:32,834
+On November 14th,
+
+54
+00:01:32,834 --> 00:01:34,611
+2023,
+
+55
+00:01:34,611 --> 00:01:37,276
+the data coming home stopped making sense.
+
+56
+00:01:37,336 --> 00:01:39,416
+The radio still worked.
+
+57
+00:01:39,416 --> 00:01:41,316
+Voyager could still hear commands.
+
+58
+00:01:41,316 --> 00:01:43,196
+But the message was a repeating pattern
+
+59
+00:01:43,196 --> 00:01:44,836
+of ones and zeros,
+
+60
+00:01:44,836 --> 00:01:46,227
+like a dial tone.
+
+61
+00:01:46,287 --> 00:01:49,127
+Engineers suspected the flight data system.
+
+62
+00:01:49,127 --> 00:01:50,787
+But the one machine that could report
+
+63
+00:01:50,787 --> 00:01:51,667
+what was wrong,
+
+64
+00:01:51,667 --> 00:01:53,509
+was the broken one.
+
+65
+00:01:53,569 --> 00:01:54,675
+So on March 1st,
+
+66
+00:01:54,675 --> 00:01:56,269
+2024,
+
+67
+00:01:56,269 --> 00:01:58,409
+they sent what they called a poke.
+
+68
+00:01:58,409 --> 00:02:00,449
+A command that nudged the computer to
+
+69
+00:02:00,449 --> 00:02:02,768
+try a different part of its software.
+
+70
+00:02:02,828 --> 00:02:03,748
+Two days later,
+
+71
+00:02:03,748 --> 00:02:05,708
+something in the stream changed.
+
+72
+00:02:05,708 --> 00:02:07,917
+One section was different from the rest.
+
+73
+00:02:07,977 --> 00:02:10,197
+It did not look like normal data.
+
+74
+00:02:10,197 --> 00:02:11,858
+But an engineer with the Deep Space
+
+75
+00:02:11,858 --> 00:02:14,022
+Network managed to decode it.
+
+76
+00:02:14,082 --> 00:02:15,602
+It was a copy of the computer's
+
+77
+00:02:15,602 --> 00:02:17,042
+entire memory.
+
+78
+00:02:17,042 --> 00:02:18,022
+Its program,
+
+79
+00:02:18,022 --> 00:02:19,002
+its variables,
+
+80
+00:02:19,002 --> 00:02:19,942
+everything.
+
+81
+00:02:19,942 --> 00:02:20,862
+For the first time,
+
+82
+00:02:20,862 --> 00:02:22,689
+they could look inside.
+
+83
+00:02:22,829 --> 00:02:24,149
+They compared it with what should have
+
+84
+00:02:24,149 --> 00:02:25,329
+been there.
+
+85
+00:02:25,329 --> 00:02:27,847
+About three percent of the memory was corrupted.
+
+86
+00:02:27,907 --> 00:02:30,467
+The cause was traced to a single chip.
+
+87
+00:02:30,467 --> 00:02:33,240
+It stored just 256 words.
+
+88
+00:02:33,300 --> 00:02:34,700
+But those words held part of the
+
+89
+00:02:34,700 --> 00:02:37,680
+program that packages Voyager's data.
+
+90
+00:02:37,680 --> 00:02:38,520
+Without them,
+
+91
+00:02:38,520 --> 00:02:40,541
+Voyager could only babble.
+
+92
+00:02:40,621 --> 00:02:42,781
+You cannot repair a chip from 15 billion
+
+93
+00:02:42,781 --> 00:02:44,121
+miles away.
+
+94
+00:02:44,121 --> 00:02:46,587
+But maybe you can stop using it.
+
+95
+00:02:46,727 --> 00:02:48,307
+The plan was to move the damaged
+
+96
+00:02:48,307 --> 00:02:50,227
+code somewhere safe.
+
+97
+00:02:50,227 --> 00:02:51,801
+There was just one problem.
+
+98
+00:02:51,861 --> 00:02:54,001
+No single free space was big enough
+
+99
+00:02:54,001 --> 00:02:54,946
+to hold it.
+
+100
+00:02:55,006 --> 00:02:56,486
+So they cut the code into pieces,
+
+101
+00:02:56,486 --> 00:02:59,390
+and tucked each piece into a different gap.
+
+102
+00:02:59,450 --> 00:03:01,630
+Then every part had to be adjusted
+
+103
+00:03:01,630 --> 00:03:03,670
+so it still worked as a whole.
+
+104
+00:03:03,670 --> 00:03:05,510
+Every reference to the old address had
+
+105
+00:03:05,510 --> 00:03:07,234
+to be found and changed.
+
+106
+00:03:07,294 --> 00:03:09,434
+There were no development tools left.
+
+107
+00:03:09,434 --> 00:03:11,134
+No hardware test bed.
+
+108
+00:03:11,134 --> 00:03:12,835
+No software emulator.
+
+109
+00:03:12,895 --> 00:03:14,555
+A chief engineer at the lab put
+
+110
+00:03:14,555 --> 00:03:15,775
+it plainly.
+
+111
+00:03:15,775 --> 00:03:18,975
+Verification of the code was by inspection only.
+
+112
+00:03:18,975 --> 00:03:19,515
+In other words,
+
+113
+00:03:19,515 --> 00:03:20,395
+people read it.
+
+114
+00:03:20,395 --> 00:03:22,043
+Very carefully.
+
+115
+00:03:22,143 --> 00:03:23,096
+On April 18th,
+
+116
+00:03:23,096 --> 00:03:23,863
+2024,
+
+117
+00:03:23,863 --> 00:03:25,197
+they sent it.
+
+118
+00:03:25,257 --> 00:03:26,777
+Twenty two and a half hours for
+
+119
+00:03:26,777 --> 00:03:27,657
+the patch to arrive.
+
+120
+00:03:27,657 --> 00:03:29,617
+Twenty two and a half more to
+
+121
+00:03:29,617 --> 00:03:31,390
+learn if it worked.
+
+122
+00:03:31,550 --> 00:03:32,850
+On April 20th,
+
+123
+00:03:32,850 --> 00:03:34,570
+Voyager answered.
+
+124
+00:03:34,570 --> 00:03:36,390
+For the first time in five months,
+
+125
+00:03:36,390 --> 00:03:39,345
+engineers could read the health of their spacecraft.
+
+126
+00:03:39,405 --> 00:03:41,065
+More patches followed.
+
+127
+00:03:41,065 --> 00:03:41,885
+By June,
+
+128
+00:03:41,885 --> 00:03:44,505
+all four remaining science instruments were returning
+
+129
+00:03:44,505 --> 00:03:46,176
+usable data.
+
+130
+00:03:46,336 --> 00:03:48,076
+That should be the end of the story.
+
+131
+00:03:48,076 --> 00:03:49,220
+It is not.
+
+132
+00:03:49,340 --> 00:03:50,432
+On November 14th,
+
+133
+00:03:50,432 --> 00:03:51,960
+2026,
+
+134
+00:03:51,960 --> 00:03:53,080
+three years to the day,
+
+135
+00:03:53,080 --> 00:03:54,541
+the data stopped again.
+
+136
+00:03:54,601 --> 00:03:57,301
+Only the empty carrier signal came home.
+
+137
+00:03:57,301 --> 00:03:59,590
+A phone line with nobody speaking.
+
+138
+00:03:59,650 --> 00:04:01,830
+The timing could hardly be worse.
+
+139
+00:04:01,830 --> 00:04:02,570
+Days later,
+
+140
+00:04:02,570 --> 00:04:05,507
+Voyager passed one full light day from Earth.
+
+141
+00:04:05,567 --> 00:04:07,287
+A command now needs a whole day
+
+142
+00:04:07,287 --> 00:04:08,427
+to get there.
+
+143
+00:04:08,427 --> 00:04:10,347
+The reply needs another whole day to
+
+144
+00:04:10,347 --> 00:04:11,287
+come back.
+
+145
+00:04:11,347 --> 00:04:12,587
+This had happened twice before,
+
+146
+00:04:12,587 --> 00:04:16,207
+in 1981 and in 2023.
+
+147
+00:04:16,207 --> 00:04:16,547
+Each time,
+
+148
+00:04:16,547 --> 00:04:18,074
+for a different reason.
+
+149
+00:04:18,134 --> 00:04:20,914
+So the team opened the records from both.
+
+150
+00:04:20,914 --> 00:04:23,774
+The notes from 1981 described a problem
+
+151
+00:04:23,774 --> 00:04:25,926
+with what are called state vectors.
+
+152
+00:04:25,986 --> 00:04:27,346
+That is a list of settings inside
+
+153
+00:04:27,346 --> 00:04:29,346
+the flight data system.
+
+154
+00:04:29,346 --> 00:04:29,846
+Get them wrong,
+
+155
+00:04:29,846 --> 00:04:31,725
+and the data stops.
+
+156
+00:04:31,785 --> 00:04:33,465
+They reset the computer and set that
+
+157
+00:04:33,465 --> 00:04:34,905
+list correctly.
+
+158
+00:04:34,905 --> 00:04:35,965
+On December 8th,
+
+159
+00:04:35,965 --> 00:04:37,738
+health reports came back.
+
+160
+00:04:37,798 --> 00:04:37,958
+Then,
+
+161
+00:04:37,958 --> 00:04:40,118
+once they were confident it was safe,
+
+162
+00:04:40,118 --> 00:04:42,158
+they switched the science back on.
+
+163
+00:04:42,158 --> 00:04:45,314
+That data reached Earth on December 19th.
+
+164
+00:04:45,474 --> 00:04:47,254
+But one question was still open at
+
+165
+00:04:47,254 --> 00:04:49,114
+NASA's last update.
+
+166
+00:04:49,114 --> 00:04:51,909
+What scrambled those settings in the first place?
+
+167
+00:04:52,009 --> 00:04:54,349
+Engineers are studying fresh copies of the
+
+168
+00:04:54,349 --> 00:04:55,649
+computers' memory.
+
+169
+00:04:55,649 --> 00:04:57,489
+And there is more to fix.
+
+170
+00:04:57,489 --> 00:05:00,109
+Some onboard clocks are now out of step,
+
+171
+00:05:00,109 --> 00:05:03,219
+with corrections planned for early 2027.
+
+172
+00:05:03,279 --> 00:05:05,539
+Voyager's power is slowly running out,
+
+173
+00:05:05,539 --> 00:05:07,699
+and instruments are being switched off one
+
+174
+00:05:07,699 --> 00:05:08,739
+by one.
+
+175
+00:05:08,739 --> 00:05:10,401
+It will not last forever.
+
+176
+00:05:10,461 --> 00:05:11,701
+But it was built to last about
+
+177
+00:05:11,701 --> 00:05:13,181
+five years.
+
+178
+00:05:13,181 --> 00:05:14,981
+It is now in its fiftieth,
+
+179
+00:05:14,981 --> 00:05:16,921
+and people are still finding ways to
+
+180
+00:05:16,921 --> 00:05:18,160
+keep it talking.
+
+181
+00:05:18,260 --> 00:05:20,380
+So here is a question for you.
+
+182
+00:05:20,380 --> 00:05:21,260
+Would you have pressed send,
+
+183
+00:05:21,260 --> 00:05:24,365
+on a fix you could never test?

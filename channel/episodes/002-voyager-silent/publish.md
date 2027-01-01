@@ -1,6 +1,5 @@
 # Publish package: episode 2
 
-**Slot:** see `../../launch/calendar.csv`. Check the "Before posting" note in `research.md` first.
 
 ## YouTube
 **Title:** Voyager 1 Went Silent. A 1981 Record Held a Clue

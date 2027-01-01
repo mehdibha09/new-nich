@@ -1,212 +1,170 @@
-import { readdir, readFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { desc } from "drizzle-orm";
 import { db } from "@/db";
-import { launchSteps } from "@/db/schema";
-import { setStep } from "./actions";
+import { videoResults } from "@/db/schema";
+import { addResult, deleteResult } from "./actions";
 import { CopyButton } from "./copy-button";
-import { STEPS } from "./steps";
+import { VIDEOS, type Video } from "./videos";
 
 export const dynamic = "force-dynamic";
 
-const ROOT = path.join(process.cwd(), "channel");
-const read = (file: string) => readFile(path.join(ROOT, file), "utf8").catch(() => "");
-
-const DOCS = [
-  ["Launch guide", "launch/README.md"],
-  ["YouTube settings and playlists", "launch/youtube/settings.md"],
-  ["Facebook and Instagram setup", "launch/meta/setup.md"],
-  ["Script draft: Apollo 13", "episodes/003-apollo-13/script.md"],
-  ["Script draft: Hubble", "episodes/004-hubble/script.md"],
-  ["Strategy and sources", "docs/01-strategy.md"],
-  ["Playbook", "docs/02-playbook.md"],
-  ["Progress and next steps", "state/PROGRESS.md"],
-  ["Asset licences", "assets/LICENSES.md"],
+const PROBLEMS = [
+  ["23.9% stayed, 76.1% swiped", "This is the main problem. Third-party guides treat under 60% as a weak opening; YouTube publishes no pass mark."],
+  ["Nothing changes for about 6 seconds", "One dim artist picture with a slow zoom. It looks like a documentary intro."],
+  ["The screen never says what it is", "“15,000,000,000 miles away when it broke” names no object. “Voyager” first appears after the hook."],
+  ["The ending is given away first", "“They fixed a dying computer” removes the reason to wait."],
+  ["66 s, watched 29 s on average", "About 44%, and that average counts only people who did not swipe away."],
 ];
 
-const ART = [
-  ["youtube/avatar.png", "Profile picture (all platforms)", "aspect-square"],
-  ["youtube/banner.jpg", "YouTube banner 2560×1440", "aspect-video"],
-  ["youtube/watermark.png", "YouTube video watermark", "aspect-square"],
-  ["meta/facebook-cover.jpg", "Facebook cover", "aspect-[1640/624]"],
+const SUGGESTIONS = [
+  "Open on a real object or photo, with 4 to 6 big words readable with sound off.",
+  "Open on the problem, not the solution.",
+  "Keep Shorts around 25 to 40 s until more people stay.",
+  "Publish the new Short alone, then read it after 48 hours before making another.",
+  "Publish the long video, and if your account allows it, set it as the “Related video” on the Voyager Short.",
+  "Do not delete or re-upload Short 1. Keep it as the baseline.",
 ];
 
-/** Returns the fenced block that follows each "## Heading" in a markdown file. */
-function blocks(md: string) {
-  return [...md.matchAll(/^## (.+)\n```\n([\s\S]*?)\n```/gm)].map((m) => ({ title: m[1], body: m[2] }));
-}
+const read = (id: string) => readFile(path.join(process.cwd(), "channel", "episodes", id, "publish.md"), "utf8").catch(() => "");
 
-/** Returns each "## Heading" section of a publish package. */
 function sections(md: string) {
-  return md
-    .split(/^## /m)
-    .slice(1)
-    .map((part) => {
-      const [title, ...rest] = part.split("\n");
-      return { title, body: rest.join("\n").replace(/\*\*/g, "").trim() };
-    })
-    .filter((s) => s.title !== "Files");
+  return md.split(/^## /m).slice(1).map((part) => {
+    const [title, ...rest] = part.split("\n");
+    return { title, body: rest.join("\n").trim() };
+  });
 }
 
-function Copyable({ title, body }: { title: string; body: string }) {
+async function VideoCard({ video }: { video: Video }) {
+  const base = `/media/${video.id}`;
+  const short = video.kind === "short";
   return (
-    <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-      <div className="flex items-center justify-between gap-3">
-        <h4 className="font-semibold">{title}</h4>
-        <CopyButton text={body} />
+    <article className={`grid gap-6 ${short ? "md:grid-cols-[280px_1fr]" : ""}`}>
+      <div>
+        <video className={`w-full rounded-2xl bg-black ${short ? "aspect-[9/16]" : "aspect-video"}`} controls playsInline preload="none" poster={`${base}/cover.jpg`} src={`${base}/final.mp4`} />
+        <p className="mt-3 flex gap-4 text-sm text-amber-300 underline">
+          <a href={`${base}/final.mp4`} download={`${video.id}.mp4`}>Download video</a>
+          <a href={`${base}/cover.jpg`} download={`${video.id}-cover.jpg`}>{short ? "Cover" : "Thumbnail"}</a>
+          <a href={`${base}/captions.srt`} download={`${video.id}.srt`}>Captions</a>
+        </p>
       </div>
-      <p className="mt-2 whitespace-pre-wrap break-words text-sm text-slate-300">{body}</p>
-    </div>
+      <div className="min-w-0 space-y-3">
+        <h3 className="text-xl font-bold">{video.name}</h3>
+        {sections(await read(video.id)).map((s) => (
+          <div key={s.title} className="rounded-xl border border-white/10 bg-white/5 p-4">
+            <div className="flex items-center justify-between gap-3">
+              <h4 className="font-semibold">{s.title}</h4>
+              <CopyButton text={s.body} />
+            </div>
+            <p className="mt-2 whitespace-pre-wrap break-words text-sm text-slate-300">{s.body}</p>
+          </div>
+        ))}
+      </div>
+    </article>
   );
 }
 
-async function loadDone() {
-  try {
-    const rows = await db.select().from(launchSteps);
-    return new Set(rows.filter((r) => r.done).map((r) => r.id));
-  } catch (error) {
-    console.error("Checklist unavailable:", error);
-    return null;
+function verdict(r: typeof videoResults.$inferSelect) {
+  const video = VIDEOS.find((v) => v.id === r.video);
+  if (!video) return "";
+  if (r.hoursAfter < 48) return "Too early. Read again at 48 h.";
+  const held = r.avgViewSeconds / video.seconds;
+  if (video.kind === "long") {
+    if (r.views < 100) return "Too few views to judge.";
+    if (held < 0.35) return "Viewers leave early: tighten the first 30 s.";
+    return "Holding reasonably. Compare click-through with the next long video.";
   }
+  if (r.stayedPct === null) return "Add the “stayed to watch” figure.";
+  if (r.stayedPct < 60) return "Opening still weak: change frame 1 and the first line.";
+  if (held < 0.6) return "Hook works, middle sags: cut it shorter.";
+  return "Working. Keep this format.";
 }
 
+const FIELDS = [
+  ["hoursAfter", "Hours since posting", true],
+  ["views", "Views", true],
+  ["avgViewSeconds", "Avg view (seconds)", true],
+  ["stayedPct", "Stayed to watch % (Shorts)", false],
+  ["ctrPct", "Click-through % (long)", false],
+  ["likes", "Likes", false],
+  ["subs", "Subscribers gained", false],
+] as const;
+
 export default async function HomePage() {
-  const ids = (await readdir(path.join(ROOT, "episodes"))).filter((e) => /^\d{3}-/.test(e)).sort();
-  const episodes = (
-    await Promise.all(
-      ids.map(async (id) => ({
-        id,
-        publish: await read(`episodes/${id}/publish.md`),
-        research: await read(`episodes/${id}/research.md`),
-      })),
-    )
-  ).filter((e) => e.publish);
-  const channelText = blocks(await read("launch/youtube/channel-text.md"));
-  const calendar = (await read("launch/calendar.csv")).trim().split(/\r?\n/).slice(1).map((l) => l.split(","));
-  const docs = await Promise.all(DOCS.map(async ([title, file]) => ({ title, body: await read(file) })));
-  const done = await loadDone();
+  const rows = await db.select().from(videoResults).orderBy(desc(videoResults.createdAt)).catch(() => null);
+  const input = "mt-1 w-full rounded-lg border border-white/15 bg-slate-900 px-3 py-2";
 
   return (
-    <main className="min-h-screen bg-[#070a14] px-5 py-10 text-slate-100">
-      <div className="mx-auto max-w-5xl space-y-14">
+    <main className="px-5 py-10">
+      <div className="mx-auto max-w-5xl space-y-12">
         <header>
           <h1 className="text-5xl font-black tracking-tight text-amber-400">PATCHED</h1>
-          <p className="mt-2 text-slate-300">Launch kit for YouTube, Instagram and Facebook.</p>
-          <nav className="mt-4 flex flex-wrap gap-4 text-sm text-amber-300 underline">
-            <a href="#checklist">Checklist</a>
-            <a href="#brand">Artwork</a>
-            <a href="#text">Channel text</a>
-            <a href="#videos">Videos</a>
-            <a href="#calendar">Calendar</a>
-            <a href="#docs">Guides</a>
-          </nav>
+          <p className="mt-2 text-slate-300">One Short, one long video, then we read the numbers.</p>
         </header>
 
-        <section id="checklist">
-          <h2 className="text-2xl font-bold">Setup checklist</h2>
-          {done ? (
-            <>
-              <p className="mt-1 text-sm text-slate-400">{done.size} of {STEPS.length} done</p>
-              <ul className="mt-4 space-y-2">
-                {STEPS.map(([id, label]) => (
-                  <li key={id}>
-                    <form action={setStep}>
-                      <input type="hidden" name="id" value={id} />
-                      <input type="hidden" name="done" value={String(!done.has(id))} />
-                      <button type="submit" aria-pressed={done.has(id)} className="flex w-full items-center gap-3 rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-left hover:border-amber-400">
-                        <span className={`grid size-5 shrink-0 place-items-center rounded border text-xs ${done.has(id) ? "border-emerald-400 bg-emerald-400 text-slate-950" : "border-slate-500"}`}>
-                          {done.has(id) ? "✓" : ""}
-                        </span>
-                        <span className={done.has(id) ? "text-slate-500 line-through" : ""}>{label}</span>
-                      </button>
-                    </form>
-                  </li>
-                ))}
-              </ul>
-            </>
-          ) : (
-            <p className="mt-2 text-sm text-slate-400">The checklist needs the database. Run `npx drizzle-kit push`.</p>
-          )}
-        </section>
-
-        <section id="brand">
-          <h2 className="text-2xl font-bold">Artwork</h2>
-          <div className="mt-4 grid gap-5 sm:grid-cols-2">
-            {ART.map(([file, label, aspect]) => (
-              <figure key={file} className="rounded-xl border border-white/10 bg-white/5 p-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/kit/${file}`} alt={label} className={`${aspect} mx-auto max-h-56 max-w-full object-contain`} />
-                <figcaption className="mt-3 flex justify-between gap-3 text-sm">
-                  <span>{label}</span>
-                  <a className="text-amber-300 underline" href={`/kit/${file}`} download>Download</a>
-                </figcaption>
-              </figure>
+        <section>
+          <h2 className="text-2xl font-bold">Why Short 1 stopped</h2>
+          <p className="mt-1 text-sm text-slate-400">1.1k views, 294 engaged views, 11 likes, 0 subscribers, 96% from the Shorts feed.</p>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {PROBLEMS.map(([title, body]) => (
+              <li key={title} className="rounded-xl border border-red-400/30 bg-red-400/5 p-4">
+                <strong>{title}</strong>
+                <p className="mt-1 text-sm text-slate-300">{body}</p>
+              </li>
             ))}
-          </div>
+          </ul>
+          <h3 className="mt-6 font-bold">What I suggest</h3>
+          <ol className="mt-2 list-decimal space-y-1 pl-5 text-slate-300">
+            {SUGGESTIONS.map((s) => <li key={s}>{s}</li>)}
+          </ol>
         </section>
 
-        <section id="text" className="space-y-3">
-          <h2 className="text-2xl font-bold">YouTube channel text</h2>
-          {channelText.map((b) => <Copyable key={b.title} {...b} />)}
+        <section className="space-y-10">
+          <h2 className="text-2xl font-bold">Ready to upload</h2>
+          <VideoCard video={VIDEOS[1]} />
+          <VideoCard video={VIDEOS[2]} />
         </section>
 
-        <section id="videos" className="space-y-10">
-          <h2 className="text-2xl font-bold">Ready videos</h2>
-          {episodes.map((ep) => (
-            <article key={ep.id} className="grid gap-6 md:grid-cols-[300px_1fr]">
-              <div>
-                <video className="aspect-[9/16] w-full rounded-2xl bg-black" controls playsInline preload="none" poster={`/media/${ep.id}/cover.jpg`} src={`/media/${ep.id}/final.mp4`} />
-                <p className="mt-3 flex gap-4 text-sm text-amber-300 underline">
-                  <a href={`/media/${ep.id}/final.mp4`} download={`${ep.id}.mp4`}>Video</a>
-                  <a href={`/media/${ep.id}/cover.jpg`} download={`${ep.id}-cover.jpg`}>Cover</a>
-                  <a href={`/media/${ep.id}/captions.srt`} download={`${ep.id}.srt`}>Captions</a>
-                </p>
-              </div>
-              <div className="min-w-0 space-y-3">
-                <h3 className="text-xl font-bold">Episode {ep.id.slice(0, 3)}</h3>
-                {sections(ep.publish).map((s) => <Copyable key={s.title} {...s} />)}
-                <details className="rounded-xl border border-white/10 p-4">
-                  <summary className="cursor-pointer font-semibold">Research and sources</summary>
-                  <pre className="mt-3 whitespace-pre-wrap break-words text-xs text-slate-300">{ep.research}</pre>
-                </details>
-              </div>
-            </article>
-          ))}
-        </section>
-
-        <section id="calendar">
-          <div className="flex items-baseline justify-between">
-            <h2 className="text-2xl font-bold">30-day calendar</h2>
-            <a className="text-sm text-amber-300 underline" href="/kit/calendar.csv" download>Download CSV</a>
-          </div>
-          <div className="mt-4 overflow-x-auto">
-            <table className="w-full whitespace-nowrap text-left text-sm">
-              <thead className="text-slate-400">
-                <tr>{["Date", "US Eastern", "UTC", "Episode", "Topic", "Status"].map((h) => <th key={h} className="py-2 pr-4">{h}</th>)}</tr>
-              </thead>
-              <tbody>
-                {calendar.map(([date, day, et, utc, ep, topic, status]) => (
-                  <tr key={date} className="border-t border-white/10">
-                    <td className="py-2 pr-4">{day} {date}</td>
-                    <td className="pr-4">{et}</td>
-                    <td className="pr-4">{utc}</td>
-                    <td className="pr-4">{ep}</td>
-                    <td className="pr-4">{topic}</td>
-                    <td className={status === "ready" ? "font-bold text-emerald-400" : "text-slate-400"}>{status}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section id="docs" className="space-y-3">
-          <h2 className="text-2xl font-bold">Guides</h2>
-          {docs.map((d) => (
-            <details key={d.title} className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <summary className="cursor-pointer font-semibold">{d.title}</summary>
-              <pre className="mt-3 whitespace-pre-wrap break-words text-xs text-slate-300">{d.body}</pre>
-            </details>
-          ))}
+        <section>
+          <h2 className="text-2xl font-bold">Results log</h2>
+          <form action={addResult} className="mt-4 grid gap-3 rounded-xl border border-white/10 bg-white/5 p-4 sm:grid-cols-4">
+            <label className="text-sm sm:col-span-4">
+              Video
+              <select name="video" className={input}>
+                {VIDEOS.map((v) => <option key={v.id} value={v.id}>{v.name}</option>)}
+              </select>
+            </label>
+            {FIELDS.map(([name, label, required]) => (
+              <label key={name} className="text-sm">
+                {label}
+                <input name={name} required={required} inputMode="decimal" pattern="[0-9]+([.,][0-9]+)?" className={input} />
+              </label>
+            ))}
+            <button className="self-end rounded-lg bg-amber-400 px-4 py-2 font-bold text-slate-950">Save</button>
+          </form>
+          {rows === null ? (
+            <p className="mt-3 text-sm text-red-300">The database is unavailable. Run `npx drizzle-kit push`.</p>
+          ) : rows.length === 0 ? (
+            <p className="mt-3 text-sm text-slate-400">No results saved yet.</p>
+          ) : (
+            <ul className="mt-4 space-y-2">
+              {rows.map((r) => (
+                <li key={r.id} className="flex items-start justify-between gap-3 rounded-lg border border-white/10 p-3 text-sm">
+                  <div>
+                    <strong>{VIDEOS.find((v) => v.id === r.video)?.name ?? r.video}</strong>
+                    <p className="text-slate-400">
+                      {r.hoursAfter} h · {r.views} views · {r.avgViewSeconds} s avg{r.stayedPct !== null && ` · ${r.stayedPct}% stayed`}{r.ctrPct !== null && ` · ${r.ctrPct}% CTR`} · {r.likes} likes · {r.subs} subs
+                    </p>
+                    <p className="text-amber-300">{verdict(r)}</p>
+                  </div>
+                  <form action={deleteResult}>
+                    <input type="hidden" name="id" value={r.id} />
+                    <button className="text-slate-400 underline">Delete</button>
+                  </form>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       </div>
     </main>

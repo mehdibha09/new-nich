@@ -5,7 +5,7 @@
     export PYTHONPATH=/tmp/pylib MODELS_DIR=/tmp/models
 
 ## Steps
-1. **Pick** the top verified item in `state/BACKLOG.md`.
+1. **Pick** one topic after reading the last results. New videos use `pipeline/story.py` with a `story.json`.
 2. **Research** into `episodes/NNN-slug/research.md` (copy `episodes/_template`). Two sources per key fact, at least one primary.
 3. **Script** in `episode.json` following `02-playbook.md`.
 4. **Images** into `episodes/NNN-slug/images/`. Search: `https://images-api.nasa.gov/search?q=...&media_type=image`; files: `https://images-api.nasa.gov/asset/<id>`. Read each credit line; skip anything marked copyright. Log every file in `assets/LICENSES.md`.

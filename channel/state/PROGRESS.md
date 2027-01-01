@@ -1,13 +1,15 @@
-# Progress (last updated 31 Dec 2026)
+# Progress (last updated 1 Jan 2027)
 
-## Done
-- [x] Research, strategy, playbook, production pipeline, QA script
-- [x] Episodes 001 and 002 rendered, automated QA passed, packaged
-- [x] Launch kit in `launch/` (artwork, channel text, settings, Meta setup, 30-day calendar)
-- [x] Script drafts for 003 and 004
+## Rule from the owner
+Make no video ahead of results. No calendar, no backlog. One Short / one long video, read the numbers, then decide.
 
-## Next, in order
-1. Owner: listen to both videos on a phone, then follow `launch/README.md`.
-2. Before posting 002: check the Voyager blog for a newly announced cause.
-3. Produce 003 and 004 (visuals + render).
-4. Fill `METRICS.csv`; after 12 uploads apply the kill/double-down rule.
+## Results so far
+- 001 Voyager Short: 1.1k views, 294 engaged, 23.9% stayed, 29 s average view, 11 likes, 0 subs.
+
+## Ready to upload (not posted yet)
+- `episodes/003-apollo-13` (28 s Short)
+- `episodes/L01-voyager-full` (5:25 long video)
+- 002 was rendered earlier with the same slow opening as 001: hold it.
+
+## Next
+Wait for the owner's 48 h numbers. Check the Voyager blog before uploading the long video.

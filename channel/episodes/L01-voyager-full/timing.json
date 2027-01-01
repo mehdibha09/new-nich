@@ -1,0 +1,1646 @@
+{
+ "total": 324.60541666666666,
+ "scenes": [
+  {
+   "visual": "hook",
+   "start": 0,
+   "end": 4.901020833333333,
+   "cues": [
+    0.0,
+    1.2599999999999998
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 4.901020833333333,
+   "end": 12.1900625,
+   "cues": [
+    0.0,
+    1.42,
+    3.54,
+    5.46
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 12.1900625,
+   "end": 19.157354166666668,
+   "cues": [
+    0.0,
+    1.8599999999999994,
+    3.74,
+    5.280000000000001
+   ]
+  },
+  {
+   "visual": "deadchip",
+   "start": 19.157354166666668,
+   "end": 26.700958333333332,
+   "cues": [
+    0.0,
+    3.3000000000000007,
+    3.719999999999999,
+    5.5
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 26.700958333333332,
+   "end": 30.896,
+   "cues": [
+    0.0,
+    1.7600000000000016
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 30.896,
+   "end": 36.50689583333333,
+   "cues": [
+    0.0,
+    1.7999999999999972,
+    4.219999999999999
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 36.50689583333333,
+   "end": 41.88579166666666,
+   "cues": [
+    0.0,
+    1.8599999999999994,
+    4.32
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 41.88579166666666,
+   "end": 48.715312499999996,
+   "cues": [
+    0.0,
+    1.1199999999999974,
+    3.1400000000000006,
+    5.0
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 48.715312499999996,
+   "end": 55.58720833333333,
+   "cues": [
+    0.0,
+    0.8999999999999986,
+    2.479999999999997,
+    4.140000000000001,
+    4.539999999999999
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 55.58720833333333,
+   "end": 62.36702083333333,
+   "cues": [
+    0.0,
+    0.8999999999999986,
+    3.1000000000000014,
+    5.060000000000002
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 62.36702083333333,
+   "end": 68.39916666666666,
+   "cues": [
+    0.0,
+    1.7999999999999972,
+    3.480000000000004,
+    4.700000000000003
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 68.39916666666666,
+   "end": 74.06672916666666,
+   "cues": [
+    0.0,
+    1.8199999999999932,
+    3.3400000000000034
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 74.06672916666666,
+   "end": 80.21743749999999,
+   "cues": [
+    0.0,
+    0.5400000000000063,
+    1.7000000000000028,
+    3.3599999999999994,
+    4.359999999999999
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 80.21743749999999,
+   "end": 85.65606249999999,
+   "cues": [
+    0.0,
+    2.8799999999999955
+   ]
+  },
+  {
+   "visual": "deadchip",
+   "start": 85.65606249999999,
+   "end": 91.89075,
+   "cues": [
+    0.0,
+    1.8599999999999994,
+    4.180000000000007
+   ]
+  },
+  {
+   "visual": "carrier",
+   "start": 91.89075,
+   "end": 97.33554166666666,
+   "cues": [
+    0.0,
+    0.9435000000000002,
+    2.719999999999999
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 97.33554166666666,
+   "end": 106.28739583333332,
+   "cues": [
+    0.0,
+    2.0799999999999983,
+    3.980000000000004,
+    5.859999999999999,
+    7.5
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 106.28739583333332,
+   "end": 113.56858333333332,
+   "cues": [
+    0.0,
+    2.8400000000000034,
+    4.5,
+    5.3799999999999955
+   ]
+  },
+  {
+   "visual": "poke",
+   "start": 113.56858333333332,
+   "end": 122.82772916666666,
+   "cues": [
+    0.0,
+    1.1062745098039244,
+    2.700000000000003,
+    4.840000000000003,
+    6.8799999999999955
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 122.82772916666666,
+   "end": 127.97749999999999,
+   "cues": [
+    0.0,
+    0.9200000000000017,
+    2.8799999999999955
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 127.97749999999999,
+   "end": 134.082375,
+   "cues": [
+    0.0,
+    2.219999999999999,
+    3.8799999999999955
+   ]
+  },
+  {
+   "visual": "back",
+   "start": 134.082375,
+   "end": 142.82879166666666,
+   "cues": [
+    0.0,
+    1.5200000000000102,
+    2.960000000000008,
+    3.9399999999999977,
+    4.9199999999999875,
+    5.860000000000014,
+    6.780000000000001
+   ]
+  },
+  {
+   "visual": "deadchip",
+   "start": 142.82879166666666,
+   "end": 147.90735416666666,
+   "cues": [
+    0.0,
+    1.3199999999999932,
+    2.5
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 147.90735416666666,
+   "end": 153.30033333333336,
+   "cues": [
+    0.0,
+    2.5600000000000023
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 153.30033333333336,
+   "end": 160.6205416666667,
+   "cues": [
+    0.0,
+    1.4000000000000057,
+    4.3799999999999955,
+    5.219999999999999
+   ]
+  },
+  {
+   "visual": "records",
+   "start": 160.6205416666667,
+   "end": 166.726625,
+   "cues": [
+    0.0,
+    2.1599999999999966,
+    3.5
+   ]
+  },
+  {
+   "visual": "relocate",
+   "start": 166.726625,
+   "end": 171.8610416666667,
+   "cues": [
+    0.0,
+    1.5800000000000125,
+    3.5
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 171.8610416666667,
+   "end": 175.00620833333338,
+   "cues": [
+    0.0,
+    2.1399999999999864
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 175.00620833333338,
+   "end": 179.44975000000005,
+   "cues": [
+    0.0,
+    1.4799999999999898
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 179.44975000000005,
+   "end": 187.29366666666672,
+   "cues": [
+    0.0,
+    2.180000000000007,
+    4.219999999999999,
+    6.060000000000002
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 187.29366666666672,
+   "end": 192.89472916666674,
+   "cues": [
+    0.0,
+    2.1399999999999864,
+    3.8400000000000034
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 192.89472916666674,
+   "end": 202.14262500000007,
+   "cues": [
+    0.0,
+    1.6599999999999966,
+    2.8799999999999955,
+    6.0800000000000125,
+    6.6200000000000045,
+    7.5
+   ]
+  },
+  {
+   "visual": "signal",
+   "start": 202.14262500000007,
+   "end": 205.25668750000008,
+   "cues": [
+    0.0,
+    0.9529411764705742,
+    1.7199999999999989
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 205.25668750000008,
+   "end": 211.55039583333343,
+   "cues": [
+    0.0,
+    1.5200000000000102,
+    2.4000000000000057,
+    4.360000000000014
+   ]
+  },
+  {
+   "visual": "back",
+   "start": 211.55039583333343,
+   "end": 219.40500000000011,
+   "cues": [
+    0.0,
+    1.3000000000000114,
+    3.0200000000000102,
+    4.840000000000003
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 219.40500000000011,
+   "end": 226.33552083333345,
+   "cues": [
+    0.0,
+    1.6599999999999966,
+    2.4799999999999898,
+    5.099999999999994
+   ]
+  },
+  {
+   "visual": "deadchip",
+   "start": 226.33552083333345,
+   "end": 229.33995833333344,
+   "cues": [
+    0.0,
+    1.740000000000009
+   ]
+  },
+  {
+   "visual": "carrier",
+   "start": 229.33995833333344,
+   "end": 234.60077083333346,
+   "cues": [
+    0.0,
+    1.0918749999999875,
+    2.6200000000000045,
+    3.740000000000009
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 234.60077083333346,
+   "end": 239.65039583333348,
+   "cues": [
+    0.0,
+    2.6999999999999886
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 239.65039583333348,
+   "end": 245.56695833333347,
+   "cues": [
+    0.0,
+    2.180000000000007,
+    2.9199999999999875
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 245.56695833333347,
+   "end": 251.34714583333349,
+   "cues": [
+    0.0,
+    1.7199999999999989,
+    2.8600000000000136,
+    4.780000000000001
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 251.34714583333349,
+   "end": 258.13350000000014,
+   "cues": [
+    0.0,
+    1.240000000000009,
+    4.859999999999985,
+    5.200000000000017
+   ]
+  },
+  {
+   "visual": "records",
+   "start": 258.13350000000014,
+   "end": 265.98568750000015,
+   "cues": [
+    0.0,
+    2.7799999999999727,
+    5.639999999999986
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 265.98568750000015,
+   "end": 271.78485416666683,
+   "cues": [
+    0.0,
+    1.3600000000000136,
+    3.3600000000000136,
+    3.8600000000000136
+   ]
+  },
+  {
+   "visual": "back",
+   "start": 271.78485416666683,
+   "end": 277.7981666666668,
+   "cues": [
+    0.0,
+    1.6800000000000068,
+    3.1200000000000045,
+    4.180000000000007
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 277.7981666666668,
+   "end": 285.47375000000017,
+   "cues": [
+    0.0,
+    0.160000000000025,
+    2.319999999999993,
+    4.360000000000014
+   ]
+  },
+  {
+   "visual": "deadchip",
+   "start": 285.47375000000017,
+   "end": 292.0087500000002,
+   "cues": [
+    0.0,
+    1.7799999999999727,
+    3.6399999999999864
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 292.0087500000002,
+   "end": 303.2794791666669,
+   "cues": [
+    0.0,
+    2.339999999999975,
+    3.6399999999999864,
+    5.480000000000018,
+    8.100000000000023
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 303.2794791666669,
+   "end": 310.46054166666687,
+   "cues": [
+    0.0,
+    2.259999999999991,
+    4.420000000000016,
+    5.4599999999999795
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 310.46054166666687,
+   "end": 318.2595625000002,
+   "cues": [
+    0.0,
+    1.240000000000009,
+    2.7200000000000273,
+    4.519999999999982,
+    6.4599999999999795
+   ]
+  },
+  {
+   "visual": "plain",
+   "start": 318.2595625000002,
+   "end": 324.6054166666668,
+   "cues": [
+    0.0,
+    2.1200000000000045,
+    3.0
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "text": "In 2023,",
+   "start": 0.0,
+   "end": 1.38,
+   "scene": 0
+  },
+  {
+   "text": "a computer failed 15 billion miles from Earth.",
+   "start": 1.38,
+   "end": 4.841020833333333,
+   "scene": 0
+  },
+  {
+   "text": "You cannot touch it.",
+   "start": 4.901020833333333,
+   "end": 6.321020833333333,
+   "scene": 1
+  },
+  {
+   "text": "You cannot swap a single part.",
+   "start": 6.321020833333333,
+   "end": 8.441020833333333,
+   "scene": 1
+  },
+  {
+   "text": "And every question you ask takes 45",
+   "start": 8.441020833333333,
+   "end": 10.361020833333333,
+   "scene": 1
+  },
+  {
+   "text": "hours to answer.",
+   "start": 10.361020833333333,
+   "end": 12.1300625,
+   "scene": 1
+  },
+  {
+   "text": "The development tools are gone.",
+   "start": 12.1900625,
+   "end": 14.0500625,
+   "scene": 2
+  },
+  {
+   "text": "So is the test equipment.",
+   "start": 14.0500625,
+   "end": 15.9300625,
+   "scene": 2
+  },
+  {
+   "text": "And if your fix is wrong,",
+   "start": 15.9300625,
+   "end": 17.4700625,
+   "scene": 2
+  },
+  {
+   "text": "you may never hear from it again.",
+   "start": 17.4700625,
+   "end": 19.097354166666666,
+   "scene": 2
+  },
+  {
+   "text": "This is how engineers repaired Voyager 1 anyway.",
+   "start": 19.157354166666668,
+   "end": 22.45735416666667,
+   "scene": 3
+  },
+  {
+   "text": "And why,",
+   "start": 22.45735416666667,
+   "end": 22.877354166666667,
+   "scene": 3
+  },
+  {
+   "text": "almost three years later,",
+   "start": 22.877354166666667,
+   "end": 24.657354166666668,
+   "scene": 3
+  },
+  {
+   "text": "it went silent again.",
+   "start": 24.657354166666668,
+   "end": 26.560958333333332,
+   "scene": 3
+  },
+  {
+   "text": "Voyager 1 launched on September 5th,",
+   "start": 26.700958333333332,
+   "end": 28.460958333333334,
+   "scene": 4
+  },
+  {
+   "text": "1977.",
+   "start": 28.460958333333334,
+   "end": 30.836,
+   "scene": 4
+  },
+  {
+   "text": "It was built to study Jupiter and Saturn,",
+   "start": 30.896,
+   "end": 32.696,
+   "scene": 5
+  },
+  {
+   "text": "on a mission designed to last about",
+   "start": 32.696,
+   "end": 35.116,
+   "scene": 5
+  },
+  {
+   "text": "five years.",
+   "start": 35.116,
+   "end": 36.446895833333336,
+   "scene": 5
+  },
+  {
+   "text": "It reached Jupiter in 1979,",
+   "start": 36.50689583333333,
+   "end": 38.36689583333333,
+   "scene": 6
+  },
+  {
+   "text": "and sent back storms bigger than our",
+   "start": 38.36689583333333,
+   "end": 40.82689583333333,
+   "scene": 6
+  },
+  {
+   "text": "whole planet.",
+   "start": 40.82689583333333,
+   "end": 41.82579166666667,
+   "scene": 6
+  },
+  {
+   "text": "In 1980,",
+   "start": 41.88579166666666,
+   "end": 43.00579166666666,
+   "scene": 7
+  },
+  {
+   "text": "it swept past Saturn.",
+   "start": 43.00579166666666,
+   "end": 45.02579166666666,
+   "scene": 7
+  },
+  {
+   "text": "That flyby bent its path up and",
+   "start": 45.02579166666666,
+   "end": 46.88579166666666,
+   "scene": 7
+  },
+  {
+   "text": "out of the plane of the planets.",
+   "start": 46.88579166666666,
+   "end": 48.6553125,
+   "scene": 7
+  },
+  {
+   "text": "Ten years later,",
+   "start": 48.715312499999996,
+   "end": 49.615312499999995,
+   "scene": 8
+  },
+  {
+   "text": "it turned around and took one last",
+   "start": 49.615312499999995,
+   "end": 51.19531249999999,
+   "scene": 8
+  },
+  {
+   "text": "family portrait.",
+   "start": 51.19531249999999,
+   "end": 52.8553125,
+   "scene": 8
+  },
+  {
+   "text": "In it,",
+   "start": 52.8553125,
+   "end": 53.255312499999995,
+   "scene": 8
+  },
+  {
+   "text": "Earth is a single pale dot.",
+   "start": 53.255312499999995,
+   "end": 55.527208333333334,
+   "scene": 8
+  },
+  {
+   "text": "In 2012,",
+   "start": 55.58720833333333,
+   "end": 56.48720833333333,
+   "scene": 9
+  },
+  {
+   "text": "it crossed into interstellar space,",
+   "start": 56.48720833333333,
+   "end": 58.68720833333333,
+   "scene": 9
+  },
+  {
+   "text": "the region between the stars.",
+   "start": 58.68720833333333,
+   "end": 60.64720833333333,
+   "scene": 9
+  },
+  {
+   "text": "And it kept talking.",
+   "start": 60.64720833333333,
+   "end": 62.24702083333332,
+   "scene": 9
+  },
+  {
+   "text": "To understand what broke,",
+   "start": 62.36702083333333,
+   "end": 64.16702083333332,
+   "scene": 10
+  },
+  {
+   "text": "you need to know that Voyager carries",
+   "start": 64.16702083333332,
+   "end": 65.84702083333333,
+   "scene": 10
+  },
+  {
+   "text": "three computers,",
+   "start": 65.84702083333333,
+   "end": 67.06702083333333,
+   "scene": 10
+  },
+  {
+   "text": "each with a backup.",
+   "start": 67.06702083333333,
+   "end": 68.33916666666666,
+   "scene": 10
+  },
+  {
+   "text": "One handles commands.",
+   "start": 68.39916666666666,
+   "end": 70.21916666666665,
+   "scene": 11
+  },
+  {
+   "text": "One keeps the spacecraft pointed,",
+   "start": 70.21916666666665,
+   "end": 71.73916666666666,
+   "scene": 11
+  },
+  {
+   "text": "so its antenna can find Earth.",
+   "start": 71.73916666666666,
+   "end": 74.00672916666666,
+   "scene": 11
+  },
+  {
+   "text": "And one,",
+   "start": 74.06672916666666,
+   "end": 74.60672916666667,
+   "scene": 12
+  },
+  {
+   "text": "the flight data system,",
+   "start": 74.60672916666667,
+   "end": 75.76672916666666,
+   "scene": 12
+  },
+  {
+   "text": "collects the measurements,",
+   "start": 75.76672916666666,
+   "end": 77.42672916666666,
+   "scene": 12
+  },
+  {
+   "text": "packs them up,",
+   "start": 77.42672916666666,
+   "end": 78.42672916666666,
+   "scene": 12
+  },
+  {
+   "text": "and hands them to the radio.",
+   "start": 78.42672916666666,
+   "end": 80.15743749999999,
+   "scene": 12
+  },
+  {
+   "text": "Its memory holds about eight thousand words.",
+   "start": 80.21743749999999,
+   "end": 83.09743749999998,
+   "scene": 13
+  },
+  {
+   "text": "Your phone holds billions of bytes.",
+   "start": 83.09743749999998,
+   "end": 85.57606249999998,
+   "scene": 13
+  },
+  {
+   "text": "And its backup memory had already failed,",
+   "start": 85.65606249999999,
+   "end": 87.51606249999999,
+   "scene": 14
+  },
+  {
+   "text": "back in 1981.",
+   "start": 87.51606249999999,
+   "end": 89.8360625,
+   "scene": 14
+  },
+  {
+   "text": "There was no spare left.",
+   "start": 89.8360625,
+   "end": 91.75075,
+   "scene": 14
+  },
+  {
+   "text": "On November 14th,",
+   "start": 91.89075,
+   "end": 92.83425,
+   "scene": 15
+  },
+  {
+   "text": "2023,",
+   "start": 92.83425,
+   "end": 94.61075,
+   "scene": 15
+  },
+  {
+   "text": "the data coming home stopped making sense.",
+   "start": 94.61075,
+   "end": 97.27554166666665,
+   "scene": 15
+  },
+  {
+   "text": "The radio still worked.",
+   "start": 97.33554166666666,
+   "end": 99.41554166666666,
+   "scene": 16
+  },
+  {
+   "text": "Voyager could still hear commands.",
+   "start": 99.41554166666666,
+   "end": 101.31554166666666,
+   "scene": 16
+  },
+  {
+   "text": "But the message was a repeating pattern",
+   "start": 101.31554166666666,
+   "end": 103.19554166666666,
+   "scene": 16
+  },
+  {
+   "text": "of ones and zeros,",
+   "start": 103.19554166666666,
+   "end": 104.83554166666666,
+   "scene": 16
+  },
+  {
+   "text": "like a dial tone.",
+   "start": 104.83554166666666,
+   "end": 106.22739583333332,
+   "scene": 16
+  },
+  {
+   "text": "Engineers suspected the flight data system.",
+   "start": 106.28739583333332,
+   "end": 109.12739583333332,
+   "scene": 17
+  },
+  {
+   "text": "But the one machine that could report",
+   "start": 109.12739583333332,
+   "end": 110.78739583333332,
+   "scene": 17
+  },
+  {
+   "text": "what was wrong,",
+   "start": 110.78739583333332,
+   "end": 111.66739583333332,
+   "scene": 17
+  },
+  {
+   "text": "was the broken one.",
+   "start": 111.66739583333332,
+   "end": 113.50858333333332,
+   "scene": 17
+  },
+  {
+   "text": "So on March 1st,",
+   "start": 113.56858333333332,
+   "end": 114.67485784313725,
+   "scene": 18
+  },
+  {
+   "text": "2024,",
+   "start": 114.67485784313725,
+   "end": 116.26858333333332,
+   "scene": 18
+  },
+  {
+   "text": "they sent what they called a poke.",
+   "start": 116.26858333333332,
+   "end": 118.40858333333333,
+   "scene": 18
+  },
+  {
+   "text": "A command that nudged the computer to",
+   "start": 118.40858333333333,
+   "end": 120.44858333333332,
+   "scene": 18
+  },
+  {
+   "text": "try a different part of its software.",
+   "start": 120.44858333333332,
+   "end": 122.76772916666665,
+   "scene": 18
+  },
+  {
+   "text": "Two days later,",
+   "start": 122.82772916666666,
+   "end": 123.74772916666666,
+   "scene": 19
+  },
+  {
+   "text": "something in the stream changed.",
+   "start": 123.74772916666666,
+   "end": 125.70772916666665,
+   "scene": 19
+  },
+  {
+   "text": "One section was different from the rest.",
+   "start": 125.70772916666665,
+   "end": 127.91749999999999,
+   "scene": 19
+  },
+  {
+   "text": "It did not look like normal data.",
+   "start": 127.97749999999999,
+   "end": 130.1975,
+   "scene": 20
+  },
+  {
+   "text": "But an engineer with the Deep Space",
+   "start": 130.1975,
+   "end": 131.8575,
+   "scene": 20
+  },
+  {
+   "text": "Network managed to decode it.",
+   "start": 131.8575,
+   "end": 134.022375,
+   "scene": 20
+  },
+  {
+   "text": "It was a copy of the computer's",
+   "start": 134.082375,
+   "end": 135.60237500000002,
+   "scene": 21
+  },
+  {
+   "text": "entire memory.",
+   "start": 135.60237500000002,
+   "end": 137.04237500000002,
+   "scene": 21
+  },
+  {
+   "text": "Its program,",
+   "start": 137.04237500000002,
+   "end": 138.022375,
+   "scene": 21
+  },
+  {
+   "text": "its variables,",
+   "start": 138.022375,
+   "end": 139.002375,
+   "scene": 21
+  },
+  {
+   "text": "everything.",
+   "start": 139.002375,
+   "end": 139.94237500000003,
+   "scene": 21
+  },
+  {
+   "text": "For the first time,",
+   "start": 139.94237500000003,
+   "end": 140.86237500000001,
+   "scene": 21
+  },
+  {
+   "text": "they could look inside.",
+   "start": 140.86237500000001,
+   "end": 142.68879166666667,
+   "scene": 21
+  },
+  {
+   "text": "They compared it with what should have",
+   "start": 142.82879166666666,
+   "end": 144.14879166666665,
+   "scene": 22
+  },
+  {
+   "text": "been there.",
+   "start": 144.14879166666665,
+   "end": 145.32879166666666,
+   "scene": 22
+  },
+  {
+   "text": "About three percent of the memory was corrupted.",
+   "start": 145.32879166666666,
+   "end": 147.84735416666666,
+   "scene": 22
+  },
+  {
+   "text": "The cause was traced to a single chip.",
+   "start": 147.90735416666666,
+   "end": 150.46735416666667,
+   "scene": 23
+  },
+  {
+   "text": "It stored just 256 words.",
+   "start": 150.46735416666667,
+   "end": 153.24033333333335,
+   "scene": 23
+  },
+  {
+   "text": "But those words held part of the",
+   "start": 153.30033333333336,
+   "end": 154.70033333333336,
+   "scene": 24
+  },
+  {
+   "text": "program that packages Voyager's data.",
+   "start": 154.70033333333336,
+   "end": 157.68033333333335,
+   "scene": 24
+  },
+  {
+   "text": "Without them,",
+   "start": 157.68033333333335,
+   "end": 158.52033333333335,
+   "scene": 24
+  },
+  {
+   "text": "Voyager could only babble.",
+   "start": 158.52033333333335,
+   "end": 160.54054166666668,
+   "scene": 24
+  },
+  {
+   "text": "You cannot repair a chip from 15 billion",
+   "start": 160.6205416666667,
+   "end": 162.7805416666667,
+   "scene": 25
+  },
+  {
+   "text": "miles away.",
+   "start": 162.7805416666667,
+   "end": 164.1205416666667,
+   "scene": 25
+  },
+  {
+   "text": "But maybe you can stop using it.",
+   "start": 164.1205416666667,
+   "end": 166.58662500000003,
+   "scene": 25
+  },
+  {
+   "text": "The plan was to move the damaged",
+   "start": 166.726625,
+   "end": 168.30662500000003,
+   "scene": 26
+  },
+  {
+   "text": "code somewhere safe.",
+   "start": 168.30662500000003,
+   "end": 170.226625,
+   "scene": 26
+  },
+  {
+   "text": "There was just one problem.",
+   "start": 170.226625,
+   "end": 171.8010416666667,
+   "scene": 26
+  },
+  {
+   "text": "No single free space was big enough",
+   "start": 171.8610416666667,
+   "end": 174.00104166666668,
+   "scene": 27
+  },
+  {
+   "text": "to hold it.",
+   "start": 174.00104166666668,
+   "end": 174.94620833333337,
+   "scene": 27
+  },
+  {
+   "text": "So they cut the code into pieces,",
+   "start": 175.00620833333338,
+   "end": 176.48620833333337,
+   "scene": 28
+  },
+  {
+   "text": "and tucked each piece into a different gap.",
+   "start": 176.48620833333337,
+   "end": 179.38975000000005,
+   "scene": 28
+  },
+  {
+   "text": "Then every part had to be adjusted",
+   "start": 179.44975000000005,
+   "end": 181.62975000000006,
+   "scene": 29
+  },
+  {
+   "text": "so it still worked as a whole.",
+   "start": 181.62975000000006,
+   "end": 183.66975000000005,
+   "scene": 29
+  },
+  {
+   "text": "Every reference to the old address had",
+   "start": 183.66975000000005,
+   "end": 185.50975000000005,
+   "scene": 29
+  },
+  {
+   "text": "to be found and changed.",
+   "start": 185.50975000000005,
+   "end": 187.23366666666672,
+   "scene": 29
+  },
+  {
+   "text": "There were no development tools left.",
+   "start": 187.29366666666672,
+   "end": 189.4336666666667,
+   "scene": 30
+  },
+  {
+   "text": "No hardware test bed.",
+   "start": 189.4336666666667,
+   "end": 191.13366666666673,
+   "scene": 30
+  },
+  {
+   "text": "No software emulator.",
+   "start": 191.13366666666673,
+   "end": 192.83472916666673,
+   "scene": 30
+  },
+  {
+   "text": "A chief engineer at the lab put",
+   "start": 192.89472916666674,
+   "end": 194.55472916666673,
+   "scene": 31
+  },
+  {
+   "text": "it plainly.",
+   "start": 194.55472916666673,
+   "end": 195.77472916666673,
+   "scene": 31
+  },
+  {
+   "text": "Verification of the code was by inspection only.",
+   "start": 195.77472916666673,
+   "end": 198.97472916666675,
+   "scene": 31
+  },
+  {
+   "text": "In other words,",
+   "start": 198.97472916666675,
+   "end": 199.51472916666674,
+   "scene": 31
+  },
+  {
+   "text": "people read it.",
+   "start": 199.51472916666674,
+   "end": 200.39472916666674,
+   "scene": 31
+  },
+  {
+   "text": "Very carefully.",
+   "start": 200.39472916666674,
+   "end": 202.04262500000007,
+   "scene": 31
+  },
+  {
+   "text": "On April 18th,",
+   "start": 202.14262500000007,
+   "end": 203.09556617647064,
+   "scene": 32
+  },
+  {
+   "text": "2024,",
+   "start": 203.09556617647064,
+   "end": 203.86262500000007,
+   "scene": 32
+  },
+  {
+   "text": "they sent it.",
+   "start": 203.86262500000007,
+   "end": 205.19668750000008,
+   "scene": 32
+  },
+  {
+   "text": "Twenty two and a half hours for",
+   "start": 205.25668750000008,
+   "end": 206.7766875000001,
+   "scene": 33
+  },
+  {
+   "text": "the patch to arrive.",
+   "start": 206.7766875000001,
+   "end": 207.6566875000001,
+   "scene": 33
+  },
+  {
+   "text": "Twenty two and a half more to",
+   "start": 207.6566875000001,
+   "end": 209.6166875000001,
+   "scene": 33
+  },
+  {
+   "text": "learn if it worked.",
+   "start": 209.6166875000001,
+   "end": 211.3903958333334,
+   "scene": 33
+  },
+  {
+   "text": "On April 20th,",
+   "start": 211.55039583333343,
+   "end": 212.85039583333344,
+   "scene": 34
+  },
+  {
+   "text": "Voyager answered.",
+   "start": 212.85039583333344,
+   "end": 214.57039583333344,
+   "scene": 34
+  },
+  {
+   "text": "For the first time in five months,",
+   "start": 214.57039583333344,
+   "end": 216.39039583333343,
+   "scene": 34
+  },
+  {
+   "text": "engineers could read the health of their spacecraft.",
+   "start": 216.39039583333343,
+   "end": 219.3450000000001,
+   "scene": 34
+  },
+  {
+   "text": "More patches followed.",
+   "start": 219.40500000000011,
+   "end": 221.0650000000001,
+   "scene": 35
+  },
+  {
+   "text": "By June,",
+   "start": 221.0650000000001,
+   "end": 221.8850000000001,
+   "scene": 35
+  },
+  {
+   "text": "all four remaining science instruments were returning",
+   "start": 221.8850000000001,
+   "end": 224.5050000000001,
+   "scene": 35
+  },
+  {
+   "text": "usable data.",
+   "start": 224.5050000000001,
+   "end": 226.17552083333342,
+   "scene": 35
+  },
+  {
+   "text": "That should be the end of the story.",
+   "start": 226.33552083333345,
+   "end": 228.07552083333346,
+   "scene": 36
+  },
+  {
+   "text": "It is not.",
+   "start": 228.07552083333346,
+   "end": 229.21995833333344,
+   "scene": 36
+  },
+  {
+   "text": "On November 14th,",
+   "start": 229.33995833333344,
+   "end": 230.43183333333343,
+   "scene": 37
+  },
+  {
+   "text": "2026,",
+   "start": 230.43183333333343,
+   "end": 231.95995833333345,
+   "scene": 37
+  },
+  {
+   "text": "three years to the day,",
+   "start": 231.95995833333345,
+   "end": 233.07995833333345,
+   "scene": 37
+  },
+  {
+   "text": "the data stopped again.",
+   "start": 233.07995833333345,
+   "end": 234.54077083333345,
+   "scene": 37
+  },
+  {
+   "text": "Only the empty carrier signal came home.",
+   "start": 234.60077083333346,
+   "end": 237.30077083333344,
+   "scene": 38
+  },
+  {
+   "text": "A phone line with nobody speaking.",
+   "start": 237.30077083333344,
+   "end": 239.59039583333347,
+   "scene": 38
+  },
+  {
+   "text": "The timing could hardly be worse.",
+   "start": 239.65039583333348,
+   "end": 241.83039583333348,
+   "scene": 39
+  },
+  {
+   "text": "Days later,",
+   "start": 241.83039583333348,
+   "end": 242.57039583333346,
+   "scene": 39
+  },
+  {
+   "text": "Voyager passed one full light day from Earth.",
+   "start": 242.57039583333346,
+   "end": 245.50695833333347,
+   "scene": 39
+  },
+  {
+   "text": "A command now needs a whole day",
+   "start": 245.56695833333347,
+   "end": 247.28695833333347,
+   "scene": 40
+  },
+  {
+   "text": "to get there.",
+   "start": 247.28695833333347,
+   "end": 248.4269583333335,
+   "scene": 40
+  },
+  {
+   "text": "The reply needs another whole day to",
+   "start": 248.4269583333335,
+   "end": 250.34695833333348,
+   "scene": 40
+  },
+  {
+   "text": "come back.",
+   "start": 250.34695833333348,
+   "end": 251.28714583333348,
+   "scene": 40
+  },
+  {
+   "text": "This had happened twice before,",
+   "start": 251.34714583333349,
+   "end": 252.5871458333335,
+   "scene": 41
+  },
+  {
+   "text": "in 1981 and in 2023.",
+   "start": 252.5871458333335,
+   "end": 256.20714583333347,
+   "scene": 41
+  },
+  {
+   "text": "Each time,",
+   "start": 256.20714583333347,
+   "end": 256.5471458333335,
+   "scene": 41
+  },
+  {
+   "text": "for a different reason.",
+   "start": 256.5471458333335,
+   "end": 258.07350000000014,
+   "scene": 41
+  },
+  {
+   "text": "So the team opened the records from both.",
+   "start": 258.13350000000014,
+   "end": 260.9135000000001,
+   "scene": 42
+  },
+  {
+   "text": "The notes from 1981 described a problem",
+   "start": 260.9135000000001,
+   "end": 263.7735000000001,
+   "scene": 42
+  },
+  {
+   "text": "with what are called state vectors.",
+   "start": 263.7735000000001,
+   "end": 265.92568750000015,
+   "scene": 42
+  },
+  {
+   "text": "That is a list of settings inside",
+   "start": 265.98568750000015,
+   "end": 267.34568750000017,
+   "scene": 43
+  },
+  {
+   "text": "the flight data system.",
+   "start": 267.34568750000017,
+   "end": 269.34568750000017,
+   "scene": 43
+  },
+  {
+   "text": "Get them wrong,",
+   "start": 269.34568750000017,
+   "end": 269.84568750000017,
+   "scene": 43
+  },
+  {
+   "text": "and the data stops.",
+   "start": 269.84568750000017,
+   "end": 271.72485416666683,
+   "scene": 43
+  },
+  {
+   "text": "They reset the computer and set that",
+   "start": 271.78485416666683,
+   "end": 273.46485416666684,
+   "scene": 44
+  },
+  {
+   "text": "list correctly.",
+   "start": 273.46485416666684,
+   "end": 274.90485416666684,
+   "scene": 44
+  },
+  {
+   "text": "On December 8th,",
+   "start": 274.90485416666684,
+   "end": 275.96485416666684,
+   "scene": 44
+  },
+  {
+   "text": "health reports came back.",
+   "start": 275.96485416666684,
+   "end": 277.7381666666668,
+   "scene": 44
+  },
+  {
+   "text": "Then,",
+   "start": 277.7981666666668,
+   "end": 277.95816666666684,
+   "scene": 45
+  },
+  {
+   "text": "once they were confident it was safe,",
+   "start": 277.95816666666684,
+   "end": 280.1181666666668,
+   "scene": 45
+  },
+  {
+   "text": "they switched the science back on.",
+   "start": 280.1181666666668,
+   "end": 282.15816666666683,
+   "scene": 45
+  },
+  {
+   "text": "That data reached Earth on December 19th.",
+   "start": 282.15816666666683,
+   "end": 285.31375000000014,
+   "scene": 45
+  },
+  {
+   "text": "But one question was still open at",
+   "start": 285.47375000000017,
+   "end": 287.25375000000014,
+   "scene": 46
+  },
+  {
+   "text": "NASA's last update.",
+   "start": 287.25375000000014,
+   "end": 289.11375000000015,
+   "scene": 46
+  },
+  {
+   "text": "What scrambled those settings in the first place?",
+   "start": 289.11375000000015,
+   "end": 291.90875000000017,
+   "scene": 46
+  },
+  {
+   "text": "Engineers are studying fresh copies of the",
+   "start": 292.0087500000002,
+   "end": 294.34875000000017,
+   "scene": 47
+  },
+  {
+   "text": "computers' memory.",
+   "start": 294.34875000000017,
+   "end": 295.6487500000002,
+   "scene": 47
+  },
+  {
+   "text": "And there is more to fix.",
+   "start": 295.6487500000002,
+   "end": 297.4887500000002,
+   "scene": 47
+  },
+  {
+   "text": "Some onboard clocks are now out of step,",
+   "start": 297.4887500000002,
+   "end": 300.1087500000002,
+   "scene": 47
+  },
+  {
+   "text": "with corrections planned for early 2027.",
+   "start": 300.1087500000002,
+   "end": 303.2194791666669,
+   "scene": 47
+  },
+  {
+   "text": "Voyager's power is slowly running out,",
+   "start": 303.2794791666669,
+   "end": 305.53947916666687,
+   "scene": 48
+  },
+  {
+   "text": "and instruments are being switched off one",
+   "start": 305.53947916666687,
+   "end": 307.6994791666669,
+   "scene": 48
+  },
+  {
+   "text": "by one.",
+   "start": 307.6994791666669,
+   "end": 308.73947916666685,
+   "scene": 48
+  },
+  {
+   "text": "It will not last forever.",
+   "start": 308.73947916666685,
+   "end": 310.40054166666687,
+   "scene": 48
+  },
+  {
+   "text": "But it was built to last about",
+   "start": 310.46054166666687,
+   "end": 311.7005416666669,
+   "scene": 49
+  },
+  {
+   "text": "five years.",
+   "start": 311.7005416666669,
+   "end": 313.1805416666669,
+   "scene": 49
+  },
+  {
+   "text": "It is now in its fiftieth,",
+   "start": 313.1805416666669,
+   "end": 314.98054166666685,
+   "scene": 49
+  },
+  {
+   "text": "and people are still finding ways to",
+   "start": 314.98054166666685,
+   "end": 316.92054166666685,
+   "scene": 49
+  },
+  {
+   "text": "keep it talking.",
+   "start": 316.92054166666685,
+   "end": 318.15956250000016,
+   "scene": 49
+  },
+  {
+   "text": "So here is a question for you.",
+   "start": 318.2595625000002,
+   "end": 320.3795625000002,
+   "scene": 50
+  },
+  {
+   "text": "Would you have pressed send,",
+   "start": 320.3795625000002,
+   "end": 321.2595625000002,
+   "scene": 50
+  },
+  {
+   "text": "on a fix you could never test?",
+   "start": 321.2595625000002,
+   "end": 324.3654166666668,
+   "scene": 50
+  }
+ ],
+ "voice_over_bed_db": 12.7
+}

@@ -14,7 +14,6 @@ Work top to bottom. Files for YouTube are in `youtube/`, for Facebook and Instag
 Follow `meta/setup.md`.
 
 ## 3. Post
-`calendar.csv` has 30 days of dates, times and files.
 
 | Episode | Status |
 |---|---|

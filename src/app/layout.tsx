@@ -3,8 +3,8 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "PATCHED · Launch kit",
-  description: "Artwork, channel text, videos and calendar for the PATCHED channel.",
+  title: "PATCHED · Studio",
+  description: "Current videos, diagnosis and results log for the PATCHED channel.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

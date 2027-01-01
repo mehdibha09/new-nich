@@ -10,3 +10,7 @@
 | 2026-12-31 | 4 uploads/week, Wed-Sat | Buffer timing data; sustainable quality |
 | 2026-12-31 | Platforms: YouTube, Instagram, Facebook (TikTok dropped) | Owner posts only on these three |
 | 2026-12-31 | Episode 002 = Voyager 1 dropout of Nov-Dec 2026 (ahead of Apollo 13) | Current news, primary sources, follows episode 001 |
+| 2027-01-01 | No forward planning; decide each video from the last results | Owner's rule |
+| 2027-01-01 | Shorts 25-40 s (was 61-75 s) until stayed-to-watch improves | 001: 29 s average of 66 s |
+| 2027-01-01 | Add a 5 min long video (Voyager full story) | Owner asked; verified research already existed |
+| 2027-01-01 | Calendar, backlog and Hubble draft removed | Same rule |

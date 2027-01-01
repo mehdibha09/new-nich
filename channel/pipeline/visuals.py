@@ -56,8 +56,9 @@ def kenburns(im, w, h, p, z0=1.0, z1=1.12, fx=.5, fy=.5):
     z = z0 + (z1 - z0) * p
     s = max(w / im.width, h / im.height) * z
     cw, ch = w / s, h / s
-    x = (im.width - cw) * fx
-    y = (im.height - ch) * fy
+    cw, ch = min(cw, im.width), min(ch, im.height)  # guard against float rounding
+    x = max(0.0, (im.width - cw) * fx)
+    y = max(0.0, (im.height - ch) * fy)
     return im.resize((w, h), Image.BILINEAR, box=(x, y, x + cw, y + ch))
 
 
