@@ -5,7 +5,7 @@ Based on frames from the v1 MP4, the script and the render code. No viewer data 
 | # | Problem in v1 | Change in v2 |
 |---|---|---|
 | 1 | Opening still held about 5 s; subject not named on screen | "VOYAGER 1 IS BROKEN" at 0 s, picture changes after a few seconds |
-| 2 | History ran from 0:26 to about 1:30 before the fault | Background cut to about 40 s |
+| 2 | History ran from 0:26 to about 1:30 before the fault | Background cut to about 26 s |
 | 3 | The dead chip arrived at 2:22 | Named in the cold open, explained much sooner |
 | 4 | One picture per scene, often static | Several shots per scene; diagrams slowly push in; QA fails any picture held over 8 s |
 | 5 | Green ticks beside "NO TEST BED", "NO EMULATOR" | Red crosses |
