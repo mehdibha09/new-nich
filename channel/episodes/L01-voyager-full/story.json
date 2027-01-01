@@ -34,9 +34,10 @@
       ],
       "big": [
        "VOYAGER 1",
-       "IS BROKEN"
+       "BROKE DOWN"
       ],
-      "y": 620
+      "y": 620,
+      "label": "NOVEMBER 2023"
      },
      {
       "diagram": "binary"

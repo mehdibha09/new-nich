@@ -40,7 +40,7 @@ def s(text, v, chapter=None, pause=.15, sfx=None):
 
 # ---------- cold open: fault, stakes, promise, twist ----------
 s("Voyager {1|one}, the most distant spacecraft NASA has, started sending home *gibberish.*",
-  shots(art("PIA17462", f=[.75, .5], z=[1.25, 1.05], big=["VOYAGER 1", "IS BROKEN"], y=620),
+  shots(art("PIA17462", f=[.75, .5], z=[1.25, 1.05], big=["VOYAGER 1", "BROKE DOWN"], y=620, label="NOVEMBER 2023"),
         dg("binary")),
   "The impossible repair", sfx="hook")
 s("It was {15 billion|fifteen billion} miles away. Inside it, one chip was *dead.*",

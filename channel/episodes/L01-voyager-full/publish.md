@@ -9,12 +9,11 @@ A dead chip, no spare memory and no way to test the fix. How engineers repaired 
 Chapters:
 0:00 The impossible repair
 0:26 A machine from 1977
-1:02 Three very old computers
-1:31 November 2023: gibberish
-2:22 One dead chip
-2:46 The fix nobody could test
-3:46 2026: silent again
-4:45 What is still unsolved
+0:52 Gibberish
+1:26 One dead chip
+1:46 The fix nobody could test
+2:36 2026: silent again
+3:23 What is still unsolved
 
 Sources:
 https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/
