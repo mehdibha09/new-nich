@@ -14,3 +14,5 @@
 | 2027-01-01 | Shorts 25-40 s (was 61-75 s) until stayed-to-watch improves | 001: 29 s average of 66 s |
 | 2027-01-01 | Add a 5 min long video (Voyager full story) | Owner asked; verified research already existed |
 | 2027-01-01 | Calendar, backlog and Hubble draft removed | Same rule |
+| 2027-01-01 | Re-cut L01 for retention before first upload (v2, about 4 min) | Owner asked; v1 reached the fault only after history |
+| 2027-01-01 | Drafts render in GitHub Actions and go to a draft release | Owner asked; review before publishing |

@@ -8,7 +8,7 @@ Make no video ahead of results. No calendar, no backlog. One Short / one long vi
 
 ## Ready to upload (not posted yet)
 - `episodes/003-apollo-13` (28 s Short)
-- `episodes/L01-voyager-full` (5:25 long video)
+- `episodes/L01-voyager-full`: v2 retention cut awaiting owner review (draft release from Actions; see its REVIEW.md). The committed final.mp4 is still v1.
 - 002 was rendered earlier with the same slow opening as 001: hold it.
 
 ## Next

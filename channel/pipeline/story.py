@@ -60,7 +60,7 @@ def chunks(text, size):
 
 
 def audio_spec(spec):
-    size = 3 if spec["format"] == "short" else 7
+    size = 3 if spec["format"] == "short" else 6
     return {"voice": spec["voice"], "speed": spec["speed"], "scenes": [
         {"visual": s.get("sfx", "plain"), "pause": s.get("pause", .25), "chunks": chunks(s["text"], size)}
         for s in spec["scenes"]]}
@@ -137,7 +137,7 @@ def d_list(d, t, p, v):
         y = 120 + i * 170
         x = 60 + (1 - k) * 300
         d.rounded_rectangle((x, y, x + 880, y + 140), 20, fill=(16, 22, 40), outline=(70, 84, 120), width=4)
-        V.mark(d, x + 85, y + 70, True, V.GREEN, 34, 14)
+        V.mark(d, x + 85, y + 70, not v.get("bad"), V.RED if v.get("bad") else V.GREEN, 34, 14)
         V.text(d, (x + 170, y + 70), item, 70, V.WHITE, "head", "lm")
 
 
@@ -194,7 +194,12 @@ def d_memory(d, t, p, v):
     mode = v.get("mode", "dead")
     for (y, x), u in used.items():
         fill = (46, 90, 160) if u else (20, 28, 48)
-        if (y, x) in dead and mode != "healthy":
+        if mode == "moved":
+            if (y, x) in dead:
+                fill = (60, 20, 24)
+            elif (y, x) in targets:
+                fill = V.AMBER if int(t * 2 + x) % 5 else V.WHITE
+        elif (y, x) in dead and mode != "healthy":
             fill = RED_A if int(t * 5) % 2 == 0 else (110, 20, 20)
         d.rectangle((ox + x * cell, oy + y * cell, ox + x * cell + cell - 7, oy + y * cell + cell - 7), fill=fill)
     if mode == "split":
@@ -284,6 +289,18 @@ def scene_image(v, t, dur, w, h):
             c.paste(V.kenburns(im, fw, fh, p, 1.0, 1.08, fx, fy), ((w - fw) // 2, int(h * (.46 if short else .45)) - fh // 2))
         else:
             c = V.kenburns(im, w, h, p, z0, z1, fx, fy)
+        if v.get("side"):
+            c = blurred(v["img"], w, h).copy()
+            scale = h * .8 / im.height
+            fw, fh = int(im.width * scale) & ~1, int(im.height * scale) & ~1
+            c.paste(V.kenburns(im, fw, fh, p, 1.0, 1.1), (int(w * .3) - fw // 2, int(h * .45) - fh // 2))
+            sd = ImageDraw.Draw(c)
+            for i, line in enumerate(v["side"]):
+                k = V.ease((t - .25 - i * .35) * 4)
+                if k > 0:
+                    fitted(sd, (w * .69 + (1 - k) * 160, h * .36 + i * 210), line, 190, V.AMBER if i else V.WHITE, w * .46, 8)
+        if v.get("dim"):
+            c = Image.blend(Image.new("RGB", (w, h), V.BG), c, v["dim"])
         c.paste(Image.new("RGB", (w, h), V.BG), (0, 0), shade(w, h, int(h * .27), int(h * (.56 if short else .68))))
     else:
         c = starfield(w, h).copy()
@@ -302,11 +319,11 @@ def scene_image(v, t, dur, w, h):
     if v.get("big") and p >= v.get("big_at", 0):
         k = 1 + .25 * (1 - V.ease((t - v.get("big_at", 0) * dur) / .2)) if v.get("big_at") else 1
         lines = v["big"]
-        size = int((150 if short else 150) * k)
+        size = int((150 if short else 200) * k)
         gap = int(size * 1.12)
         y = v.get("y", 420 if short else 470) - gap * (len(lines) - 1) / 2
         for i, line in enumerate(lines):
-            col = V.AMBER if i == len(lines) - 1 else V.WHITE
+            col = (V.RED if v.get("red") else V.AMBER) if i == len(lines) - 1 else V.WHITE
             fitted(d, (w / 2, y + i * gap), line, size, col, w - (140 if short else 240), 9)
         if v.get("sub"):
             fitted(d, (w / 2, y + len(lines) * gap - 20), v["sub"], 52, V.WHITE, w - 160, 4)
@@ -319,6 +336,52 @@ def scene_image(v, t, dur, w, h):
         else:
             V.text(d, (w - 30, h - 24), v["credit"], 22, (170, 175, 190), "body", "rm", 2)
     return c
+
+
+def shot_at(v, t, dur, cues):
+    """Split a scene into its shots, cutting on the caption change nearest each even division."""
+    shots = v.get("shots")
+    if not shots:
+        return v, t, dur
+    edges = [0.0]
+    for i in range(1, len(shots)):
+        want = dur * i / len(shots)
+        near = min(cues or [want], key=lambda c: abs(c - want))
+        cut = near if abs(near - want) < 1.2 and near > edges[-1] + 1 else want
+        edges.append(cut)
+    edges.append(dur)
+    i = max(k for k in range(len(shots)) if edges[k] <= t or k == 0)
+    return shots[i], t - edges[i], edges[i + 1] - edges[i]
+
+
+def push_in(c, z):
+    w, h = c.size
+    dx, dy = w * (1 - 1 / z) / 2, h * (1 - 1 / z) / 2
+    return c.resize((w, h), Image.BILINEAR, box=(dx, dy, w - dx, h - dy))
+
+
+def long_caption(c, cap, words, t):
+    """Large caption with the word being spoken lit up (timing estimated from letter count)."""
+    d = ImageDraw.Draw(c)
+    w, h = c.size
+    size = 62
+    while True:
+        f = V.font("body", size)
+        space = size * .28
+        widths = [d.textlength(x, font=f) for x, _ in words]
+        width = sum(widths) + space * (len(words) - 1)
+        if width <= 1760 or size <= 40:
+            break
+        size -= 4
+    said = (t - cap["start"]) / max(.1, (cap["end"] - cap["start"]) * .92)
+    total = sum(len(x) + 1 for x, _ in words)
+    x, y, seen = w / 2 - width / 2, 975, 0
+    d.rounded_rectangle((x - 28, y - 50, x + width + 28, y + 50), 18, fill=(0, 0, 0))
+    for (word, hi), ww in zip(words, widths):
+        now = seen / total <= said < (seen + len(word) + 1) / total
+        seen += len(word) + 1
+        d.text((x, y), word, font=f, fill=V.AMBER if now or hi else V.WHITE, anchor="lm")
+        x += ww + space
 
 
 def caption(c, t):
@@ -334,10 +397,12 @@ def caption(c, t):
         words.append((word.replace("*", ""), hi))
         if word.endswith("*"):
             hi = False
-    kind, size = ("head", 112) if short else ("body", 52)
+    if not short:
+        return long_caption(c, cap, words, t)
+    kind, size = "head", 112
     if short:
         words = [(x.upper(), y) for x, y in words]
-    maxw = 880 if short else 1600
+    maxw = 880
     while True:
         f = V.font(kind, size)
         space = size * .28
@@ -345,12 +410,9 @@ def caption(c, t):
         if width <= maxw or size <= 34:
             break
         size -= 4
-    x = (530 if short else w / 2) - width / 2
-    y = 1365 if short else 985
-    if not short:
-        d.rounded_rectangle((x - 24, y - 42, x + width + 24, y + 42), 14, fill=(0, 0, 0))
+    x, y = 530 - width / 2, 1365
     for word, h_ in words:
-        d.text((x, y), word, font=f, fill=V.AMBER if h_ else V.WHITE, anchor="lm", stroke_width=9 if short else 0, stroke_fill=(0, 0, 0))
+        d.text((x, y), word, font=f, fill=V.AMBER if h_ else V.WHITE, anchor="lm", stroke_width=9, stroke_fill=(0, 0, 0))
         x += d.textlength(word, font=f) + space
 
 
@@ -360,9 +422,11 @@ def frame(n):
     i = next((i for i, s in enumerate(scenes) if s["start"] <= t < s["end"]), len(scenes) - 1)
     s = scenes[i]
     w, h = S["size"]
-    c = scene_image(S["visuals"][i], t - s["start"], s["end"] - s["start"], w, h)
-    since = t - s["start"]
-    if s["start"] > 0 and since < .18:
+    v, since, length = shot_at(S["visuals"][i], t - s["start"], s["end"] - s["start"], s["cues"])
+    c = scene_image(v, since, length, w, h)
+    if h < w and "img" not in v:
+        c = push_in(c, 1.0 + .07 * min(1.0, since / max(length, .01)))  # diagrams never sit still
+    if t > .2 and since < .18:
         z = 1 + (.07 if h > w else .03) * (1 - V.ease(since / .18))
         dx, dy = w * (1 - 1 / z) / 2, h * (1 - 1 / z) / 2
         c = c.resize((w, h), Image.BILINEAR, box=(dx, dy, w - dx, h - dy))
@@ -373,6 +437,13 @@ def frame(n):
         d.rectangle((0, 0, int(w * t / S["total"]), 8), fill=V.AMBER)
     else:
         V.text(d, (36, 44), "PATCHED", 36, V.AMBER, anchor="lm", stroke=2)
+        title = S["chapters"][i]
+        if title and i and t - s["start"] < 3.5:
+            f = V.font("head", 46)
+            tw = d.textlength(title.upper(), font=f)
+            x = w - (tw + 60) * V.ease((t - s["start"]) / .3)
+            d.rectangle((x, 130, w, 206), fill=V.AMBER)
+            d.text((x + 28, 168), title.upper(), font=f, fill=(0, 0, 0), anchor="lm")
     return c
 
 
@@ -381,6 +452,7 @@ def init(ep_dir, spec, timing):
     S["images"] = Path(ep_dir) / "images"
     S["size"] = (1080, 1920) if spec["format"] == "short" else (1920, 1080)
     S["visuals"] = [s["v"] for s in spec["scenes"]]
+    S["chapters"] = [s.get("chapter") for s in spec["scenes"]]
 
 
 def frame_bytes(n):
@@ -442,7 +514,7 @@ def qa(ep, spec, timing):
 
     script = " ".join(c[0] for sc in audio_spec(spec)["scenes"] for c in sc["chunks"]).replace("*", "")
     sm = difflib.SequenceMatcher(None, norm(script), norm(heard), autojunk=False)
-    lo, hi = (25, 45) if spec["format"] == "short" else (270, 345)
+    lo, hi = (25, 45) if spec["format"] == "short" else (210, 345)
     size = Path(video).stat().st_size / 1e6
     checks = [
         ("Resolution", ("1080x1920" if spec["format"] == "short" else "1920x1080") in info, spec["format"]),
@@ -455,6 +527,16 @@ def qa(ep, spec, timing):
         ("Voice >= 12 dB above music/SFX", timing["voice_over_bed_db"] >= 12, f"{timing['voice_over_bed_db']} dB"),
         ("File under 100 MB", size < 100, f"{size:.1f} MB"),
     ]
+    longest = 0.0
+    for sc, tm in zip(spec["scenes"], timing["scenes"]):
+        length = tm["end"] - tm["start"]
+        at = 0.0
+        while at < length - .01:
+            _, since, part = shot_at(sc["v"], at, length, tm["cues"])
+            longest = max(longest, part)
+            at += max(.1, part - since)
+    if spec["format"] == "long":
+        checks.append(("No picture held over 8 s", longest <= 8, f"{longest:.1f} s"))
     out = [f"# QA: {spec['id']}", "", "| Check | Result | Value |", "|---|---|---|"]
     out += [f"| {n} | {'PASS' if ok else 'FAIL'} | {val} |" for n, ok, val in checks]
     out += ["", "Not checked by machine: a person should listen once on a phone speaker.", "", "## Differences between script and transcript", ""]
@@ -498,7 +580,11 @@ def main():
     w, h = S["size"]
 
     if a.stills:
-        cells = [frame(0)] + [frame(int((s["start"] + (s["end"] - s["start"]) * .65) * FPS)) for s in timing["scenes"]]
+        times = [0.0]
+        for sc, tm in zip(spec["scenes"], timing["scenes"]):
+            n = len(sc["v"].get("shots", [1]))
+            times += [tm["start"] + (tm["end"] - tm["start"]) * (k + .7) / n for k in range(n)]
+        cells = [frame(int(x * FPS)) for x in times]
         tw, th = (270, 480) if h > w else (384, 216)
         cols = 6 if h > w else 5
         sheet = Image.new("RGB", (cols * (tw + 6), math.ceil(len(cells) / cols) * (th + 6)), "white")

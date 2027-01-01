@@ -106,12 +106,13 @@ def _add(mix, sig, at, gain=1.0):
 def music(total, scenes):
     """Dark A-minor pad and pulse that turns to C major when Voyager answers."""
     mix = np.zeros(int(total * SR) + SR, np.float32)
-    resolve = next((s["start"] for s in scenes if s["visual"] in ("answer", "back")), total * 0.8)
     minor = [[110, 130.81, 164.81], [87.31, 130.81, 174.61], [73.42, 110, 146.83], [82.41, 123.47, 164.81]]
     major = [[130.81, 164.81, 196], [98, 146.83, 196], [87.31, 130.81, 174.61], [130.81, 196, 261.63]]
     bar, t, i = 4.0, 0.0, 0
     while t < total:
-        chord = (major if t + 1 >= resolve else minor)[i % 4]
+        # major only while Voyager is healthy again: from an "answer" until the next failure
+        mood = [s["visual"] for s in scenes if s["start"] <= t + 1 and s["visual"] in ("answer", "drop", "carrier")]
+        chord = (major if mood and mood[-1] == "answer" else minor)[i % 4]
         for f in chord:
             _add(mix, _tone(f, bar + 1, (1, .35, .15), .004) * _env(int((bar + 1) * SR), 1.0, 1.2), t, .16)
         _add(mix, _tone(chord[0] / 2, bar, (1, .2)) * _env(int(bar * SR), .2, .8), t, .22)
@@ -126,6 +127,11 @@ def music(total, scenes):
         _add(mix, _tone(note, .18, (1, .25)) * _env(int(.18 * SR), .005, .17), t, .075 if k % 4 == 0 else .045)
         t += step
         k += 1
+    # the music cuts out for the "it happened again" turn
+    for s in scenes:
+        if s["visual"] == "drop":
+            a, b = int(s["start"] * SR), int(s["end"] * SR)
+            mix[a:b] *= .12
     return mix[: int(total * SR)]
 
 
@@ -183,6 +189,8 @@ def sfx(total, scenes):
         if v == "silent_hook":
             boom(0.02, .9)
             boom(a + c[4], .6)
+        if v == "drop":
+            boom(a, .9)
         if v == "carrier":
             boom(a + c[1], .8)
         if v == "vectors":

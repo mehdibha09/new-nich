@@ -16,3 +16,6 @@
 - Don't open on the resolution ("they fixed").
 - Whisper needs `av` below 17.
 - Long renders exceed 10 minutes with QA: run in the background.
+- Put the fault before the history. Change the picture every few seconds; never hold one over 8 s.
+- Big text lower than y=660 on 16:9 collides with captions.
+- Check what a tick or a major chord *says*: v1 ticked "NO TEST BED" and played a happy key over a failure.
